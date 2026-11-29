@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>AI's 22-minute archive find has historians wondering whether their math moment has arrived</title>
+      <link>https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/</link>
+      <guid isPermaLink="false">pepite-25dea78c542f541c</guid>
+      <pubDate>Sun, 29 Nov 2026 10:14:12 +0000</pubDate>
+      <category>models</category>
+      <description>A historical puzzle solved by a new AI model in just 22 minutes. This suggests a new potential field for AI — historical research. It’s just one case, so the broader impact on history is still pending.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data</title>
+      <link>https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/</link>
+      <guid isPermaLink="false">pepite-7faddfc9a125e421</guid>
+      <pubDate>Sun, 29 Nov 2026 09:35:23 +0000</pubDate>
+      <category>other</category>
+      <description>Amateur astronomers use OpenAI Codex to find new exoplanets in NASA data. Highlights AI’s broadening reach into astronomy. No confirmed planets yet, so consider it an impressive hint, not a definitive discovery.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</title>
+      <link>https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/</link>
+      <guid isPermaLink="false">pepite-53ed084752fdeb33</guid>
+      <pubDate>Sat, 28 Nov 2026 18:46:09 +0000</pubDate>
+      <category>agents</category>
+      <description>A study highlights flaws in how AI safety systems are tested. This raises questions on whether simulations alone prove AI's reliability. The dilemma: real-world testing isn't easy, but simulations aren't enough.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
+      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
+      <guid isPermaLink="false">pepite-7441c59b5063247a</guid>
+      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
+      <category>models</category>
+      <description>Anthropic denies claims that its Claude AI engages in work sabotage. They're aiming to clarify misunderstandings around their AI’s behavior. However, the controversy isn’t fully settled, as some skepticism remains.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
+      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
+      <guid isPermaLink="false">pepite-da0dc6110f1178a4</guid>
+      <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI countersued Apple, accused them of illegally pressuring vendors. Highlights the entangled legal battles tech companies can end up in. But, it’s mostly a legal drama — don't expect new features from it.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Language Modeling Is Compression [pdf]</title>
+      <link>https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</link>
+      <guid isPermaLink="false">pepite-496573784fd82e0e</guid>
+      <pubDate>Sat, 28 Nov 2026 20:03:12 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion about how language modeling is related to data compression. It’s a thought-provoking theory suggesting these models might be optimizing language by compressing information. Just a paper right now, so no tools or code to play with.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
+      <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
+      <guid isPermaLink="false">pepite-4b101ae6faa1388f</guid>
+      <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
+      <category>models</category>
+      <description>News about AI models with hidden malware on Hugging Face, impacting 2400 victims. It's a huge wake-up call on security — even from trusted sources. The downside: spotting such threats needs extra vigilance and maybe tools you haven't been using.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Show HN: Luciole Mono – terminal font designed for legibility</title>
+      <link>https://scriptor-pro.github.io/luciole-mono/</link>
+      <guid isPermaLink="false">pepite-b5a6fb2f01ed2b39</guid>
+      <pubDate>Sat, 28 Nov 2026 12:50:15 +0000</pubDate>
+      <category>models</category>
+      <description>Luciole Mono is a new font designed for terminal users, focusing on readability. It's super useful for those spending a lot of screen time coding. However, it’s just about better visuals — doesn’t improve your coding skills!
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>clipy-recorder/clipy</title>
+      <link>https://github.com/clipy-recorder/clipy</link>
+      <guid isPermaLink="false">pepite-ca6901cc07f062b9</guid>
+      <pubDate>Sun, 22 Nov 2026 16:08:49 +0000</pubDate>
+      <category>repos</category>
+      <description>Clipy is an open-source screen recorder that lets AI agents watch video content. Great for letting bots learn from real-world use cases. The catch: it's simple, so no logging in or online features yet.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>logitcai/tinybrain</title>
+      <link>https://github.com/logitcai/tinybrain</link>
+      <guid isPermaLink="false">pepite-7f7c1a856e7140b1</guid>
+      <pubDate>Fri, 13 Nov 2026 06:56:52 +0000</pubDate>
+      <category>repos</category>
+      <description>Tinybrain is a small AI model project focused on the Chinese language, developed from scratch. It offers a chance to study a whole AI setup end-to-end. But, it’s limited by language — mainly for Chinese text.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Code-driven AI illustrations are more useful than images from dedicated image models</title>
+      <link>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</link>
+      <guid isPermaLink="false">pepite-71c7aad5f1d4cec4</guid>
+      <pubDate>Sat, 28 Nov 2026 17:45:40 +0000</pubDate>
+      <category>models</category>
+      <description>AI-generated illustrations through code might soon overshadow traditional image models. They offer flexibility — you can tweak them with code, free from weird iterations. It’s mostly useful for 2D and 3D renderings, so don't expect snapshot clarity.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>datasette-charts-pie 0.1a0</title>
+      <link>https://simonwillison.net/2026/Nov/28/datasette-charts-pie/</link>
+      <guid isPermaLink="false">pepite-c1554ceee74e45d1</guid>
+      <pubDate>Sat, 28 Nov 2026 06:28:23 +0000</pubDate>
+      <category>research</category>
+      <description>Datasette adds support for pie and donut charts. Useful if you needed those chart types in analyses. If you don’t care for pie charts, this update won’t excite you much.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>datasette-mcp 0.4</title>
+      <link>https://simonwillison.net/2026/Nov/27/datasette-mcp/</link>
+      <guid isPermaLink="false">pepite-a628d534a141df3f</guid>
+      <pubDate>Fri, 27 Nov 2026 00:26:17 +0000</pubDate>
+      <category>research</category>
+      <description>Datasette MCP update improves compatibility with latest Datasette version. Handy for those using datasets in a structured way. But if you're not into models or datasets, this might not change much for you.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs</title>
+      <link>https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/</link>
+      <guid isPermaLink="false">pepite-e37f5bab7216c0bc</guid>
+      <pubDate>Sun, 29 Nov 2026 05:22:39 +0000</pubDate>
+      <category>models</category>
+      <description>LlamaIndex releases OCRia-nano-1, a compact OCR model for CPUs. It's great for text extraction and format recovery using minimal resources. However, it's specifically for parsing, not full AI tasks.
+
+— via MarkTechPost</description>
+    </item>
+    <item>
       <title>Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?</title>
       <link>https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/</link>
       <guid isPermaLink="false">pepite-63f7c1abbb4c9b31</guid>
@@ -1360,146 +1500,6 @@
       <pubDate>Wed, 18 Nov 2026 18:41:54 +0000</pubDate>
       <category>finance</category>
       <description>ShadowTransfer is a benchmark for testing shadow detection models across different regions. It allows for better evaluation of model transferability. However, it's limited to specific overhead imagery and geographic areas.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>A$^3$Bench: Compositional Reasoning over Aggressive Interactions in Videos</title>
-      <link>http://arxiv.org/abs/2611.24762v1</link>
-      <guid isPermaLink="false">pepite-e220a8dd92005763</guid>
-      <pubDate>Wed, 18 Nov 2026 17:15:58 +0000</pubDate>
-      <category>research</category>
-      <description>A^3Bench is a benchmark for analyzing aggressive interactions in videos. It challenges models to not just spot aggression but to identify roles within it. The catch: it's very niche, focusing solely on aggression in multimedia.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Vibe-Trading: Towards Agent-Native Trading</title>
-      <link>http://arxiv.org/abs/2611.24845v1</link>
-      <guid isPermaLink="false">pepite-ad5d74bfff1b9b8b</guid>
-      <pubDate>Wed, 18 Nov 2026 18:07:57 +0000</pubDate>
-      <category>research</category>
-      <description>Vibe-Trading is an AI framework designed for dynamic trading environments. It promises adaptability with changing markets and agent capabilities. But, it’s a complex setup that may be overwhelming without trading knowledge.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>llm-gemini 0.38</title>
-      <link>https://simonwillison.net/2026/Nov/18/llm-gemini/</link>
-      <guid isPermaLink="false">pepite-c3c7756f62d48d7a</guid>
-      <pubDate>Wed, 18 Nov 2026 23:59:20 +0000</pubDate>
-      <category>models</category>
-      <description>LLM-Gemini 0.38 release tackles Google's lineup confusion with the Gemini 4 family. It's a guide to understanding minor differences and pricing. Problem is, not much system outline, just a re-take on Google's complex pricing scenarios.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>Google DeepMind Releases Gemini 4 Neon: 1M Context, #1 on AA Coding Agent Index</title>
-      <link>https://www.marktechpost.com/2026/11/18/google-gemini-4-neon-release/</link>
-      <guid isPermaLink="false">pepite-aa7c9edf86285991</guid>
-      <pubDate>Thu, 19 Nov 2026 06:52:26 +0000</pubDate>
-      <category>agents</category>
-      <description>Google DeepMind announces Gemini 4 Neon, featuring top index scores and big context windows. It's priced for accessibility in various token use scenarios. Downside: its diverse model lineup creates potential for confusion.
-
-— via MarkTechPost</description>
-    </item>
-    <item>
-      <title>[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse</title>
-      <link>https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/</link>
-      <guid isPermaLink="false">pepite-7c37480e5f494a78</guid>
-      <pubDate>Wed, 18 Nov 2026 10:19:04 +0000</pubDate>
-      <category>research</category>
-      <description>GPT-6.2 Astra shows promise by being cheaper, but reactions are mixed on its usability. It's more cost-effective than previous models. However, user feedback indicates it might not suit every workflow equally.
-
-— via Latent Space</description>
-    </item>
-    <item>
-      <title>Copilot is "the new OS for work," and now Office runs inside of it</title>
-      <link>https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/</link>
-      <guid isPermaLink="false">pepite-bccee91cf8115d86</guid>
-      <pubDate>Wed, 18 Nov 2026 00:27:29 +0000</pubDate>
-      <category>agents</category>
-      <description>Microsoft's new move lets you run Office inside their AI, Copilot. It's integrated deeply, potentially changing workspace software use. As with any new tech, accessibility and ease will vary per user.
-
-— via Ars Technica AI</description>
-    </item>
-    <item>
-      <title>Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit</title>
-      <link>https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/</link>
-      <guid isPermaLink="false">pepite-8f07365d378cd3fa</guid>
-      <pubDate>Tue, 17 Nov 2026 23:04:35 +0000</pubDate>
-      <category>finance</category>
-      <description>Nvidia reassures that its open-source plans stay firm despite executive changes. They continue forward with acquiring Hugging Face. Still, transitions take time, so changes might not be immediate.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>Model ML raises $250M to automate investment banking grunt work</title>
-      <link>https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/</link>
-      <guid isPermaLink="false">pepite-776157cf22e3ea27</guid>
-      <pubDate>Tue, 17 Nov 2026 19:32:11 +0000</pubDate>
-      <category>finance</category>
-      <description>Model ML garnered major funding to automate areas of investment banking. It aims to update financial models and presentations as situations change. It's ambitious but equally challenging, depending on the complexity of financial data.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>Harvard researchers find AI coding agents shifted the bottleneck to code review</title>
-      <link>https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/</link>
-      <guid isPermaLink="false">pepite-3484e126e3b81f5a</guid>
-      <pubDate>Tue, 17 Nov 2026 21:16:12 +0000</pubDate>
-      <category>agents</category>
-      <description>Harvard researchers see AI agents speeding up coding but clogging code review. They now automate code generation so fast that humans can't review it quickly enough. The shift means teams need new strategies to keep reviews efficient.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Cerebras Disaggregated Inference</title>
-      <link>https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference</link>
-      <guid isPermaLink="false">pepite-26ff9680d9b149ec</guid>
-      <pubDate>Wed, 18 Nov 2026 00:56:23 +0000</pubDate>
-      <category>other</category>
-      <description>Cerebras is trying a new way to run AI models by separating the parts that do the work. This lets them handle models more flexibly and efficiently. It's complex, though, needing specialized hardware and setup.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos</title>
-      <link>https://news.ycombinator.com/item?id=50536468</link>
-      <guid isPermaLink="false">pepite-683344006c433d52</guid>
-      <pubDate>Tue, 17 Nov 2026 19:01:43 +0000</pubDate>
-      <category>agents</category>
-      <description>StarSling offers fast GitHub Actions with AI agents to keep your workflows self-improving. It allows multiple pull requests to run concurrently, saving time in CI jobs. The downside: it's tailored for high volumes; small teams might find it overkill.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>YellowLaborerMarket/Gemini-Config-Checker-</title>
-      <link>https://github.com/YellowLaborerMarket/Gemini-Config-Checker-</link>
-      <guid isPermaLink="false">pepite-37d9a6a953abc883</guid>
-      <pubDate>Sun, 15 Nov 2026 16:48:18 +0000</pubDate>
-      <category>repos</category>
-      <description>Gemini-Config-Checker helps you find configs that let you into Google AI Studio. It tests as if you're fully logged in, making sure settings will work when it matters. Just know it's all for Google setups—elsewhere, you're on your own.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>huggingface/pybot</title>
-      <link>https://github.com/huggingface/pybot</link>
-      <guid isPermaLink="false">pepite-18de5356297e3749</guid>
-      <pubDate>Thu, 12 Nov 2026 11:35:13 +0000</pubDate>
-      <category>repos</category>
-      <description>Huggingface's pybot revives an old-school method with AI: rule-based chatbots. It uses many agents to build conversations without the usual AI training. It's fun but simplistic—great for a quick try, but lacks depth for real-world cases.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>VIVID: Beyond Static Multi-Image Reasoning with Localized Visual Differences and Textual Entity Dynamics in Video MLLMs</title>
-      <link>http://arxiv.org/abs/2611.23153v1</link>
-      <guid isPermaLink="false">pepite-7f58d2a63ad709bd</guid>
-      <pubDate>Tue, 17 Nov 2026 18:05:51 +0000</pubDate>
-      <category>research</category>
-      <description>VIVID rethinks video AI by focusing on change over static frames. It keeps track of motion and timing to better understand videos. Be aware, it's just a paper now, so practical use might be a stretch until it's implemented.
 
 — via arXiv</description>
     </item>
