@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>Anthropic rejects claims that Claude sabotages coding work tied to AI development</title>
+      <link>https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/</link>
+      <guid isPermaLink="false">pepite-a396a1fb216dcbb3</guid>
+      <pubDate>Sun, 29 Nov 2026 12:37:38 +0000</pubDate>
+      <category>finance</category>
+      <description>Anthropic dismisses claims that their AI, Claude, intentionally messes up coding tasks. They assure users it's more about the AI being cautiously configured than sabotage. The catch: some mistrust remains, and the statement comes with no concrete dataset or method changes.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous"</title>
+      <link>https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/</link>
+      <guid isPermaLink="false">pepite-681c340c9fe74865</guid>
+      <pubDate>Sun, 29 Nov 2026 14:00:22 +0000</pubDate>
+      <category>models</category>
+      <description>Philosopher Thomas Nagel critiques the notion of conscious AI systems. He argues that AI can't have consciousness due to the lack of biological components. The twist: this perspective hasn't stopped ongoing debates about AI's capabilities.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
+      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
+      <guid isPermaLink="false">pepite-bd47087ce50da699</guid>
+      <pubDate>Sun, 29 Nov 2026 15:36:00 +0000</pubDate>
+      <category>finance</category>
+      <description>Rocket, a rival to coding platforms like Replit, is shutting down. Despite backing from big investors, financial strains forced this closure. The catch: it shows even strong startups can struggle in the competitive tech environment.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>mays69426/oobabooga-webui</title>
+      <link>https://github.com/mays69426/oobabooga-webui</link>
+      <guid isPermaLink="false">pepite-42b2524c375e92e1</guid>
+      <pubDate>Mon, 30 Nov 2026 03:35:52 +0000</pubDate>
+      <category>repos</category>
+      <description>Oobabooga-webui is a hassle-free setup tool for running AI models on your PC. It simplifies the installation with an easy Windows command or offline archive option. The catch: you need to tweak some files yourself before starting.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>closure5573/facefusion-fp8</title>
+      <link>https://github.com/closure5573/facefusion-fp8</link>
+      <guid isPermaLink="false">pepite-5d3b5889903b7a79</guid>
+      <pubDate>Mon, 30 Nov 2026 03:33:24 +0000</pubDate>
+      <category>repos</category>
+      <description>Facefusion-fp8 makes it simple to set up AI to swap faces in videos on your Windows computer. It's convenient with instant setup commands or offline downloads to suit your needs. The limitation: configuration tweaks are still on you before the final launch.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</title>
+      <link>https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</link>
+      <guid isPermaLink="false">pepite-efaa2c359a8d6405</guid>
+      <pubDate>Mon, 30 Nov 2026 00:53:27 +0000</pubDate>
+      <category>other</category>
+      <description>Nvidia is reportedly cutting its gaming GPU supply by another 20-30% for Q4. This affects builders depending on these GPUs for AI and gaming rigs. The downside: get ready for possible delays and increased prices.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
+      <link>https://pequalnp.com/pnp</link>
+      <guid isPermaLink="false">pepite-d3eed0f586e2c1a3</guid>
+      <pubDate>Sun, 29 Nov 2026 13:43:04 +0000</pubDate>
+      <category>agents</category>
+      <description>A discussion explores using AI agents to tackle solving the P equals NP problem. It's fascinating because it leverages collective intelligence for one of the biggest unsolved issues in computer science. But don't expect a solution anytime soon — this is pure brainstorming, no breakthroughs or code yet.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Ask HN: What software and hardware are you sing for self hosted LLM rigs?</title>
+      <link>https://news.ycombinator.com/item?id=50695664</link>
+      <guid isPermaLink="false">pepite-52ab715a320b152a</guid>
+      <pubDate>Mon, 30 Nov 2026 04:12:57 +0000</pubDate>
+      <category>models</category>
+      <description>A Hacker News thread delves into what software and hardware enthusiasts use for self-hosted LLMs. It's valuable insight for those wanting to run language models at home. However, the conversation is scattered — expect mixed quality and advice.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
+      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
+      <guid isPermaLink="false">pepite-bac68c4c09ffe7d6</guid>
+      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
+      <category>agents</category>
+      <description>Simon Willison talks about what's next for coding, now considered 'solved,' on Lenny's Podcast. He's honest about the evolving role of engineers in the era of coding agents. Here's the catch: no magic answer here, just more questions to ponder.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents</title>
+      <link>http://arxiv.org/abs/2611.37877v1</link>
+      <guid isPermaLink="false">pepite-830b91d8a5ac7120</guid>
+      <pubDate>Fri, 27 Nov 2026 18:31:14 +0000</pubDate>
+      <category>research</category>
+      <description>EchoMERIT proposes a new way to approach AI in echocardiography. It combines clinical experience with tool correction, aiming for more reliable outcomes. The hurdle: it's still a concept from a research paper, so implementation isn't ready yet.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>A Quantum Duality for Grokking Transformers</title>
+      <link>http://arxiv.org/abs/2611.37934v1</link>
+      <guid isPermaLink="false">pepite-05875a921c2aa0ef</guid>
+      <pubDate>Fri, 27 Nov 2026 18:56:43 +0000</pubDate>
+      <category>research</category>
+      <description>A deep dive paper links quantum dynamics to Transformer models, offering insights into Grokking during training. This research might give developers a leg up on optimizing AI models. But, it's theoretical stuff — intriguing but abstract, requiring a serious math background.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks</title>
+      <link>http://arxiv.org/abs/2611.37917v1</link>
+      <guid isPermaLink="false">pepite-9ce9bf62f66e7d64</guid>
+      <pubDate>Fri, 27 Nov 2026 18:52:43 +0000</pubDate>
+      <category>research</category>
+      <description>A study suggests using honeypot training to steer LLMs away from harmful errors. This method reshapes models to fail safely when attacked. The downside: currently academic, with no clear path to practical application.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows</title>
+      <link>https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/</link>
+      <guid isPermaLink="false">pepite-9c2950516e79173b</guid>
+      <pubDate>Sun, 29 Nov 2026 11:12:57 +0000</pubDate>
+      <category>agents</category>
+      <description>Some people let AI spend big on Black Friday, with agents reportedly making significant purchases. Stripe data highlights the leap in AI-assisted shopping. The risk: not everyone might vet their AI's buying decisions as carefully as needed.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI</title>
+      <link>https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/</link>
+      <guid isPermaLink="false">pepite-7ad943940759cd89</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
+      <category>models</category>
+      <description>AI addiction is rising, with some people seeking help from 12-step programs. This Wired article highlights the struggle of those overusing AI tools like ChatGPT. Remember: awareness doesn't equal easy solutions — moderation must be balanced personally.
+
+— via Wired AI</description>
+    </item>
+    <item>
       <title>AI's 22-minute archive find has historians wondering whether their math moment has arrived</title>
       <link>https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/</link>
       <guid isPermaLink="false">pepite-25dea78c542f541c</guid>
@@ -1360,146 +1500,6 @@
       <pubDate>Thu, 19 Nov 2026 17:57:59 +0000</pubDate>
       <category>finance</category>
       <description>A paper on improving AI post-training by making models teach themselves better. It aims to refine model behaviors for efficiency. The limitation: it's a research paper with code, implying further work needed for practical use.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Asuka-FM: A System-Architectural Co-Design Framework for Efficient Text-to-Image Pretraining on Consumer Hardware</title>
-      <link>http://arxiv.org/abs/2611.26437v1</link>
-      <guid isPermaLink="false">pepite-a5b26c3a8c326605</guid>
-      <pubDate>Thu, 19 Nov 2026 17:12:34 +0000</pubDate>
-      <category>research</category>
-      <description>Framework for text-to-image AI model training on consumer hardware. Targets cost barriers in academia with efficient setups. The catch: it's tailored for those already working with text-to-image models and has technical setup requirements.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>MemFolder: Structure-Guided Memory Folding for Efficient Agent Memory Management</title>
-      <link>http://arxiv.org/abs/2611.26427v1</link>
-      <guid isPermaLink="false">pepite-452697e19e60e618</guid>
-      <pubDate>Thu, 19 Nov 2026 17:05:55 +0000</pubDate>
-      <category>research</category>
-      <description>A framework for efficient memory management in long-term AI agents. It reduces memory loads during long interactions. The downside: primarily for developers handling complex AI memory, not for immediate casual use.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Token fraud is here and it’s BAD (YouTube)</title>
-      <link>https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/</link>
-      <guid isPermaLink="false">pepite-e486efe85b2a356a</guid>
-      <pubDate>Fri, 20 Nov 2026 02:49:57 +0000</pubDate>
-      <category>finance</category>
-      <description>A YouTube video discussing token fraud in AI services. It offers insights into managing AI service abuse. The catch: it's a look into current fraud challenges, offering awareness rather than direct solutions.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>Trying to get our Arms around AI efficiency</title>
-      <link>https://stackoverflow.blog/2026/11/20/trying-to-get-our-arms-around-ai-efficiency/</link>
-      <guid isPermaLink="false">pepite-51d5d5089f75519e</guid>
-      <pubDate>Fri, 20 Nov 2026 08:40:00 +0000</pubDate>
-      <category>agents</category>
-      <description>Discussion on AI efficiency in edge devices and robotics safety. Highlights AI's growth into physical systems. The catch: it's part of ongoing talks and strategies, not an off-the-shelf tool.
-
-— via Stack Overflow</description>
-    </item>
-    <item>
-      <title>[AINews] Gemini 4 Neon: GDM's Opus/Sol Contender</title>
-      <link>https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/</link>
-      <guid isPermaLink="false">pepite-f0a746966dedf0f1</guid>
-      <pubDate>Thu, 19 Nov 2026 07:07:43 +0000</pubDate>
-      <category>finance</category>
-      <description>An article discussing Google’s new Gemini 4 Neon, a model that claims top performance on specific AI indexes. It offers competitive pricing and index ranks. However, the pricing and model variants can be confusing.
-
-— via Latent Space</description>
-    </item>
-    <item>
-      <title>OCR models now digitize a million pages for under $130 as costs drop fivefold in 18 months</title>
-      <link>https://the-decoder.com/ocr-models-now-digitize-a-million-pages-for-under-130-as-costs-drop-fivefold-in-18-months/</link>
-      <guid isPermaLink="false">pepite-ab196dc93b9e80d3</guid>
-      <pubDate>Thu, 19 Nov 2026 09:28:01 +0000</pubDate>
-      <category>models</category>
-      <description>A drop in OCR costs means a million pages digitized for under $130, thanks to AI models. This opens up affordable digitization projects for businesses. But be cautious: quality may vary with different sources and types of documents.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Satya Nadella predicts AI agents will reshuffle the economics of the web</title>
-      <link>https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/</link>
-      <guid isPermaLink="false">pepite-acb7f96633bb0398</guid>
-      <pubDate>Wed, 18 Nov 2026 22:58:11 +0000</pubDate>
-      <category>agents</category>
-      <description>Microsoft's strategy to replace third-party AI models with its own cheaper solutions is evolving. It claims cost savings without sacrificing performance. The catch: these are specialized enterprise solutions, not for general use yet.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>Microsoft is replacing outside AI models in its own products with cheaper in-house alternatives</title>
-      <link>https://the-decoder.com/microsoft-is-replacing-outside-ai-models-in-its-own-products-with-cheaper-in-house-alternatives/</link>
-      <guid isPermaLink="false">pepite-0250765af6030c2e</guid>
-      <pubDate>Wed, 18 Nov 2026 18:47:36 +0000</pubDate>
-      <category>agents</category>
-      <description>Microsoft's AI division MAI unveiled seven new models for code, security, images, language, and routing at Ignite. MAI Code 2 reaches 98 percent of GPT-6.1 Sol's performance at 40 percent of the cost, according to Microsoft. The models are built for running AI agents around the clock in enterprises. The article Microsoft is replacing outside AI models in…
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Show HN: Mastra Factory, the open-source software factory we use to build Mastra</title>
-      <link>https://news.ycombinator.com/item?id=50548660</link>
-      <guid isPermaLink="false">pepite-a01cb222a3021023</guid>
-      <pubDate>Wed, 18 Nov 2026 16:53:42 +0000</pubDate>
-      <category>agents</category>
-      <description>Mastra Factory is an open-source tool to help manage and maintain an AI framework. It's designed to streamline the building process for large projects, like the Mastra TypeScript agent framework. The downside: it's specific to Mastra's context, so might not fit other frameworks out of the box.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>LLM assisted reverse engineering</title>
-      <link>https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering</link>
-      <guid isPermaLink="false">pepite-cb7dab9c9283970d</guid>
-      <pubDate>Wed, 18 Nov 2026 22:29:13 +0000</pubDate>
-      <category>models</category>
-      <description>This article discusses using large language models (LLMs) in reverse engineering. LLMs can help automate and simplify the understanding of complex code. The catch: it requires pre-existing knowledge of reverse engineering and AI to be truly effective.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Previous-Token Prediction Based LLM Inversion for Prompt Reconstruction</title>
-      <link>https://arxiv.org/abs/2607.29378</link>
-      <guid isPermaLink="false">pepite-cc929e16e5c37b8f</guid>
-      <pubDate>Thu, 19 Nov 2026 01:27:02 +0000</pubDate>
-      <category>models</category>
-      <description>A new method for reconstructing prompts using language models is proposed. It shows promise in understanding how models interpret past inputs in text generation. The twist: this is largely theoretical and lacks a ready-to-use implementation.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>weightcashiercupola/Gemini-Config-Checker-</title>
-      <link>https://github.com/weightcashiercupola/Gemini-Config-Checker-</link>
-      <guid isPermaLink="false">pepite-78ad730c42b6f0a2</guid>
-      <pubDate>Sun, 15 Nov 2026 16:47:11 +0000</pubDate>
-      <category>repos</category>
-      <description>Gemini-Config-Checker helps test proxy configurations for Google AI Studio and Gemini. It automates real-world testing in a user-signed browser. But be aware: it's specialized, needing specific setups and configurations.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>simplexai-labs/linger</title>
-      <link>https://github.com/simplexai-labs/linger</link>
-      <guid isPermaLink="false">pepite-7c01d2ac3b860709</guid>
-      <pubDate>Tue, 10 Nov 2026 03:50:38 +0000</pubDate>
-      <category>repos</category>
-      <description>Linger offers a personal AI agent running locally with a powerful model. It allows sophisticated tasks without cloud dependency, keeping costs low. The catch: it needs significant local hardware resources (GPU, RAM) to operate efficiently.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>ShadowTransfer: A Geographic Transfer Benchmark for Overhead Shadow Detection</title>
-      <link>http://arxiv.org/abs/2611.24904v1</link>
-      <guid isPermaLink="false">pepite-ad22c3211cc3550e</guid>
-      <pubDate>Wed, 18 Nov 2026 18:41:54 +0000</pubDate>
-      <category>finance</category>
-      <description>ShadowTransfer is a benchmark for testing shadow detection models across different regions. It allows for better evaluation of model transferability. However, it's limited to specific overhead imagery and geographic areas.
 
 — via arXiv</description>
     </item>
