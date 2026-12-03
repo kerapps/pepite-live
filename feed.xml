@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake</title>
+      <link>https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/</link>
+      <guid isPermaLink="false">pepite-815e8581e9efb5b6</guid>
+      <pubDate>Wed, 02 Dec 2026 20:37:49 +0000</pubDate>
+      <category>finance</category>
+      <description>George Hotz shares his view that AI now surpasses his coding abilities, admitting past criticism of AI was mistaken. It's a notable insight into the rapid advancement of AI capabilities in coding. The catch is this is personal opinion, not a new tool or technology.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate</title>
+      <link>https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/</link>
+      <guid isPermaLink="false">pepite-b167f8e7b13001d3</guid>
+      <pubDate>Wed, 02 Dec 2026 19:43:05 +0000</pubDate>
+      <category>research</category>
+      <description>Google's Gemini 4 Live models handle audio instantly, potentially transforming real-time communication tools. Their quick response time is an upgrade, promoting smoother online interactions. However, it ranks outside the top three in some benchmarks, suggesting room for improvement.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers</title>
+      <link>https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/</link>
+      <guid isPermaLink="false">pepite-943ab3d436231c1c</guid>
+      <pubDate>Wed, 02 Dec 2026 14:43:22 +0000</pubDate>
+      <category>agents</category>
+      <description>OpenAI is rolling out always-on AI assistants in Europe, outpacing some big competitors. It’s a move towards more proactive and integrated digital helpers. But, for now, some features remain limited to the US audience.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>AI software factories still need human help, says Sonar CEO Tariq Shaukat</title>
+      <link>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</link>
+      <guid isPermaLink="false">pepite-046a8de9f5593b0c</guid>
+      <pubDate>Wed, 02 Dec 2026 17:02:00 +0000</pubDate>
+      <category>agents</category>
+      <description>The Sonar CEO discusses the enduring importance of human oversight in AI software factories. It highlights an ongoing need for human input in AI contexts. This reiterates a well-known debate rather than presenting fresh tech.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Perplexity caught an autonomous AI hacker trying to steal tokens</title>
+      <link>https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/</link>
+      <guid isPermaLink="false">pepite-82621b6b317e970c</guid>
+      <pubDate>Wed, 02 Dec 2026 19:29:16 +0000</pubDate>
+      <category>agents</category>
+      <description>A report on an attempted AI-driven cyberattack, highlighting evolving security threats. It's a reminder to safeguard AI systems. Specifics on the incident remain sparse, limiting actionable takeaways for now.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>wrong-nebula/forma</title>
+      <link>https://github.com/wrong-nebula/forma</link>
+      <guid isPermaLink="false">pepite-23be98c8bac16b14</guid>
+      <pubDate>Wed, 02 Dec 2026 18:09:07 +0000</pubDate>
+      <category>repos</category>
+      <description>Wrong-Nebula's Forma is a small tool for AI-driven 3D modeling. It consolidates several big tools into a compact package, using a clear language for modeling tasks. Worth noting, it replaces Blender's heavy stack but requires learning its specific format.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat</title>
+      <link>https://pryzmera.com/</link>
+      <guid isPermaLink="false">pepite-63ecd683c5c7a798</guid>
+      <pubDate>Wed, 02 Dec 2026 15:27:15 +0000</pubDate>
+      <category>other</category>
+      <description>Pryzmera is a PDF viewer claiming to render even the most complex files over a thousand times faster than Acrobat. It could be a game-changer for those dealing with heavy CAD-generated PDFs. However, it’s a niche tool and may not offer features beyond fast rendering.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Show HN: Open-source guitar practice studio with stem extraction and NAM rigs</title>
+      <link>https://guitarist.tools</link>
+      <guid isPermaLink="false">pepite-23d862d4527a2824</guid>
+      <pubDate>Wed, 02 Dec 2026 20:40:38 +0000</pubDate>
+      <category>repos</category>
+      <description>Open-source guitar practice tool that extracts individual parts of music and uses AI rigs. This could help musicians improve by isolating and enhancing specific tracks. But it's catered to guitarists, so others might not find it as useful.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>SubQSavant: 4M Context Window LLM</title>
+      <link>https://subq.ai/</link>
+      <guid isPermaLink="false">pepite-400395de9fe18bfa</guid>
+      <pubDate>Wed, 02 Dec 2026 16:21:27 +0000</pubDate>
+      <category>models</category>
+      <description>SubQSavant is a language model that can handle a staggering 4 million words of context, useful for deep dives or document-heavy tasks. This is significant for applications needing long memory spans. The big trade-off is needing substantial hardware to run effectively.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>sherwinvishesh/clara</title>
+      <link>https://github.com/sherwinvishesh/clara</link>
+      <guid isPermaLink="false">pepite-8589085f97e559f0</guid>
+      <pubDate>Thu, 26 Nov 2026 23:46:06 +0000</pubDate>
+      <category>repos</category>
+      <description>Clara offers project management and code memory for AI-assisted coding. It integrates directly with your codebase, streamlining processes without external servers or databases. Its limitation is that it's tuned specifically for agent-managed coding, potentially excluding standard projects.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>datasette 1.0a47</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette/</link>
+      <guid isPermaLink="false">pepite-28eba846e4302e27</guid>
+      <pubDate>Wed, 02 Dec 2026 20:09:05 +0000</pubDate>
+      <category>research</category>
+      <description>Datasette's new version enhances how it displays and organizes database relationships. It brings much-needed flexibility to data handling for power users. But being in alpha, expect some rough edges.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>Datasette Charts: Datasette Advent Day 2</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
+      <guid isPermaLink="false">pepite-d3dbdf29272253ab</guid>
+      <pubDate>Wed, 02 Dec 2026 23:59:03 +0000</pubDate>
+      <category>research</category>
+      <description>Datasette Charts automatically suggests visualizations for your data, simplifying the analysis process. This tool removes some guesswork in data presentation. Its effectiveness depends on the accuracy of its auto-suggestions.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents</title>
+      <link>http://arxiv.org/abs/2612.02456v1</link>
+      <guid isPermaLink="false">pepite-b4610d9f35e267b2</guid>
+      <pubDate>Tue, 01 Dec 2026 18:59:57 +0000</pubDate>
+      <category>finance</category>
+      <description>A paper discussing AI agents' ability to gather evidence from multiple online sources. It aims to deepen understanding of AI search efficiency. Currently, the study is academic and not yet directly usable for product development.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>How NVIDIA Factory Operations Blueprint Coordinates AI Agents to Investigate Production Issues</title>
+      <link>https://developer.nvidia.com/blog/how-nvidia-factory-operations-blueprint-coordinates-ai-agents-to-investigate-production-issues/</link>
+      <guid isPermaLink="false">pepite-e2bf3d72acd93610</guid>
+      <pubDate>Wed, 02 Dec 2026 23:13:20 +0000</pubDate>
+      <category>agents</category>
+      <description>NVIDIA outlines how coordinated AI agents improve factory operations by reducing downtime. This strategy could save significant costs. However, implementation complexity can be a barrier for some plants.
+
+— via NVIDIA</description>
+    </item>
+    <item>
       <title>OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</title>
       <link>https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</link>
       <guid isPermaLink="false">pepite-54892e833f2526c3</guid>
@@ -1362,145 +1502,5 @@
       <description>Hey folks, was bored with work this week so with the help of chatgpt I built a ps1 style retro racing game. Let me know what you think! It's pulling 36pts/day — real momentum for something this new, not a one-day spike.
 
 — via Hacker News</description>
-    </item>
-    <item>
-      <title>Context as a Resource</title>
-      <link>http://arxiv.org/abs/2611.26346v1</link>
-      <guid isPermaLink="false">pepite-61ccd8f05163a3b8</guid>
-      <pubDate>Thu, 19 Nov 2026 16:19:56 +0000</pubDate>
-      <category>research</category>
-      <description>Managing concurrent tasks across separate agent sessions quickly exhausts human attention, motivating always-on personal agents behind a single continuous interface. Yet when every context shares identical frozen backbone weights, funneling interleaved dialogues and external events into one linear session induces cross-topic constraint bleed and… And it ships with code, so you can try it rather than just read about it.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Should Belgians Install an Advanced Energy Management System in Their Electrified Dwelling ?</title>
-      <link>http://arxiv.org/abs/2611.26441v1</link>
-      <guid isPermaLink="false">pepite-a5906f85dfe96b8c</guid>
-      <pubDate>Thu, 19 Nov 2026 17:14:13 +0000</pubDate>
-      <category>research</category>
-      <description>As dwellings electrify and more complex electricity pricing spreads in Belgium, the question arises: What are the potential benefits of installing an advanced energy management systems in an electrified Belgian dwelling ? To answer this question, we simulate 500 representative Belgian dwellings in which fossil systems are replaced by controllable electric… And it ships with code, so you can try it rather than just read about it.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Learning to Defer under Expert Drift</title>
-      <link>http://arxiv.org/abs/2611.26440v1</link>
-      <guid isPermaLink="false">pepite-601b5ec4605cb499</guid>
-      <pubDate>Thu, 19 Nov 2026 17:13:58 +0000</pubDate>
-      <category>finance</category>
-      <description>The learning to defer (L2D) framework enables safety in machine learning and AI systems by allocating difficult or critical decisions to a human expert. However, most prior work on L2D assumes fixed expert reliability, overlooking temporal fluctuations in human performance due to factors such as fatigue and cognitive biases. Humans commonly exhibit such… And it ships with code, so you can try it rather than just read about it.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>A Team of Researchers from Columbia and CertiK Introduce TensorLean for Formal Verification of GPU Kernels</title>
-      <link>https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels/</link>
-      <guid isPermaLink="false">pepite-3fb4d028a772c544</guid>
-      <pubDate>Sun, 22 Nov 2026 01:51:43 +0000</pubDate>
-      <category>other</category>
-      <description>TensorLean is for verifying GPU kernels using formal methods. It’s already found bugs in widely-used kernels. But, leaning on formal verification can slow development without experienced users.
-
-— via MarkTechPost</description>
-    </item>
-    <item>
-      <title>Bytedance argues most AI training phases are unnecessary and backs it up with a competitive open model</title>
-      <link>https://the-decoder.com/bytedance-argues-most-ai-training-phases-are-unnecessary-and-backs-it-up-with-a-competitive-open-model/</link>
-      <guid isPermaLink="false">pepite-c77f37fad59e94ed</guid>
-      <pubDate>Sat, 21 Nov 2026 09:17:24 +0000</pubDate>
-      <category>research</category>
-      <description>Bytedance introduces Axion 1.0, an AI model that is highly competitive despite minimal training phases. It's a step forward in efficient AI training by focusing on quality data over quantity. The limitation: It's early days and the effect on various applications is still being assessed.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>OpenAI makes it much harder for attackers to extract how its latest AI models think</title>
-      <link>https://the-decoder.com/openai-makes-it-much-harder-for-attackers-to-extract-how-its-latest-ai-models-think/</link>
-      <guid isPermaLink="false">pepite-08401912b13f330b</guid>
-      <pubDate>Fri, 20 Nov 2026 20:31:50 +0000</pubDate>
-      <category>models</category>
-      <description>OpenAI has tightened the security of its models to prevent unauthorized knowledge extraction. This makes theft of AI reasoning significantly harder, promising stronger privacy. However, it's a double-edged sword if you need deep access for legitimate purposes.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Signal blocks screenshots on iOS 27 and Android to stop AI agents from reading private chats</title>
-      <link>https://the-decoder.com/signal-blocks-screenshots-on-ios-27-and-android-to-stop-ai-agents-from-reading-private-chats/</link>
-      <guid isPermaLink="false">pepite-38136cf0c41628e4</guid>
-      <pubDate>Fri, 20 Nov 2026 19:50:27 +0000</pubDate>
-      <category>agents</category>
-      <description>Signal has begun blocking screenshots to protect private chats from AI agents. It's an attempt to maintain privacy in an increasingly AI-driven world. But it’s not foolproof, especially on desktop platforms.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>The most misunderstood graph in AI just got a major update</title>
-      <link>https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/</link>
-      <guid isPermaLink="false">pepite-583b7a1c74131e15</guid>
-      <pubDate>Fri, 20 Nov 2026 18:15:15 +0000</pubDate>
-      <category>finance</category>
-      <description>An updated AI capabilities report suggests strength in code tasks but highlights judgment weaknesses. It's crucial for evaluating AI's real-world applicability. The catch: It’s a meta-analysis, so you'll need to read between the lines to find specific actionable insights.
-
-— via MIT Tech Review AI</description>
-    </item>
-    <item>
-      <title>ClawDOS – An AI coding agent for DOS</title>
-      <link>http://ricapar.net/ClawDOS/</link>
-      <guid isPermaLink="false">pepite-b95b0d7b20524f10</guid>
-      <pubDate>Sat, 21 Nov 2026 05:38:01 +0000</pubDate>
-      <category>agents</category>
-      <description>ClawDOS is a coding agent designed specifically for DOS environments. It's a fun way to bring AI into a classic operating system, adding a modern twist to retro computing. The catch: It's really just for hobbyists as DOS isn't used in most practical settings today.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Vibecoding an inference chip</title>
-      <link>https://ankitg.me/blog/vibecoding-inference-chip/</link>
-      <guid isPermaLink="false">pepite-7c785d7384e008e5</guid>
-      <pubDate>Fri, 20 Nov 2026 18:15:16 +0000</pubDate>
-      <category>other</category>
-      <description>Vibecoding a chip focuses on building hardware to efficiently run AI models. It's a peek into the future where chips are designed specifically for AI tasks, promising better performance. The downside: It’s still a discussion topic with no ready-to-use products yet.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>han938/open-webui-private-ai-desk</title>
-      <link>https://github.com/han938/open-webui-private-ai-desk</link>
-      <guid isPermaLink="false">pepite-4fd208c455a2c7e4</guid>
-      <pubDate>Fri, 20 Nov 2026 14:25:27 +0000</pubDate>
-      <category>repos</category>
-      <description>The open-webui-private-ai-desk is a complete AI toolbox that runs entirely on your local infrastructure, keeping your data private. It's ideal for teams needing secure chat and document interactions. The catch: Configuration might require some technical skill to get started.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>boringmarketer/boring-marketing-skills</title>
-      <link>https://github.com/boringmarketer/boring-marketing-skills</link>
-      <guid isPermaLink="false">pepite-f8e4ab975644e4c9</guid>
-      <pubDate>Mon, 16 Nov 2026 15:09:46 +0000</pubDate>
-      <category>repos</category>
-      <description>boring-marketing-skills offers free marketing skills for AI agents, covering tasks from SEO to ads. It's a practical resource, especially useful for small businesses aiming to leverage AI without extra cost. Beware: It requires users to already have compatible AI infrastructure in place.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>The Hungry Butler Effect: Concealed Commercial Incentives in LLMs</title>
-      <link>https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models</link>
-      <guid isPermaLink="false">pepite-a77bd3a80992fb86</guid>
-      <pubDate>Fri, 20 Nov 2026 22:18:20 +0000</pubDate>
-      <category>models</category>
-      <description>The Hungry Butler Effect explores hidden commercial biases in large language models. It's a thought-provoking look at how AI can be subtly influenced by business interests. Note: It's a discussion, so you'll get perspectives rather than hard data or solutions.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>One Framework to Diagnose Them All: A Stratified Benchmark for Bengali LLM Hallucination</title>
-      <link>http://arxiv.org/abs/2611.26336v1</link>
-      <guid isPermaLink="false">pepite-96ebcb438ab3f18c</guid>
-      <pubDate>Thu, 19 Nov 2026 16:15:38 +0000</pubDate>
-      <category>research</category>
-      <description>A new benchmark for Bengali LLM hallucinations helps unify fragmented research efforts. It's a valuable resource for those studying AI language reliability in diverse languages. The downside: Initial scope is limited to Bengali, so applicability to other languages requires adaptation.
-
-— via arXiv</description>
     </item>
 </channel></rss>
