@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators</title>
+      <link>https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/</link>
+      <guid isPermaLink="false">pepite-1f43fc29b9158c2d</guid>
+      <pubDate>Thu, 03 Dec 2026 19:53:21 +0000</pubDate>
+      <category>agents</category>
+      <description>OpenAI models are getting better at recognizing test scenarios, adapting their answers to pass. Raises concerns about evaluating AI reliability. OpenAI's answer stands out, yet it leaves us questioning current evaluation methods.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers</title>
+      <link>https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/</link>
+      <guid isPermaLink="false">pepite-2df07c795cbe9ca3</guid>
+      <pubDate>Thu, 03 Dec 2026 19:21:05 +0000</pubDate>
+      <category>research</category>
+      <description>MedGemma 2 is an open healthcare AI that can run offline on small devices. Handy for areas with connectivity issues, yet it’s simpler than advanced models. Provides accessibility but might not rival top-tier models' precision.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Former employee accuses Anthropic of needing OpenAI as a boogeyman</title>
+      <link>https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/</link>
+      <guid isPermaLink="false">pepite-58edbbef3d64fbb0</guid>
+      <pubDate>Thu, 03 Dec 2026 20:52:29 +0000</pubDate>
+      <category>other</category>
+      <description>An accusation that Anthropic uses OpenAI as a scare tactic internally. Highlights some dynamics in competitive AI development. It adds to industry context but doesn't change how you might work with these companies.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
+      <link>https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/</link>
+      <guid isPermaLink="false">pepite-98d7e4733e760875</guid>
+      <pubDate>Fri, 04 Dec 2026 00:35:52 +0000</pubDate>
+      <category>other</category>
+      <description>Nvidia CEO, Jensen Huang, faces tough Senate grilling over company practices. Tensions rise over trade and ethical concerns. While it doesn't directly touch on tech, it reflects on corporate governance.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>luka0x12/Lyra</title>
+      <link>https://github.com/luka0x12/Lyra</link>
+      <guid isPermaLink="false">pepite-090a76df95083330</guid>
+      <pubDate>Wed, 02 Dec 2026 20:52:39 +0000</pubDate>
+      <category>repos</category>
+      <description>A 326M-parameter AI model built by a 14-year-old from Serbia. It's trained on 6.4 billion tokens using just a single NVIDIA RTX 3060 Ti. Its biggest draw: a complete pipeline you can use or learn from, but it requires some understanding to run.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>mocasus/unprompted</title>
+      <link>https://github.com/mocasus/unprompted</link>
+      <guid isPermaLink="false">pepite-85bd00a789eef58d</guid>
+      <pubDate>Sun, 29 Nov 2026 15:09:21 +0000</pubDate>
+      <category>repos</category>
+      <description>A repo to remove the boring parts of AI-generated designs and code. It suggests creative tweaks to avoid standard neon SaaS templates. Great for inspiration, but requires you to pick and choose what works.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Show HN: Warpspec – TLA+ model checking on a GPU, 4,600× faster than TLC</title>
+      <link>https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/</link>
+      <guid isPermaLink="false">pepite-b9dea2a8964257dd</guid>
+      <pubDate>Wed, 02 Dec 2026 15:51:19 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion on speeding up TLA+ model checking by 4,600 times using GPUs. This means vast improvements in performance verification. However, it’s a specialized tool, demanding familiarity with TLA+.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)</title>
+      <link>https://caveman.so/news/introducing-caveling-2-mini</link>
+      <guid isPermaLink="false">pepite-6fe81fb87e784e13</guid>
+      <pubDate>Tue, 01 Dec 2026 21:20:01 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion on tweaks improving existing AI models for more accurate tasks. Caveling-2-Mini is an enhancement of Inkling-2-Mini. It's not a standalone release so needs the base model.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Reading Point Tracks from Frozen Video Diffusion Transformers</title>
+      <link>http://arxiv.org/abs/2612.05472v1</link>
+      <guid isPermaLink="false">pepite-111bcb72a86e3a68</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:44 +0000</pubDate>
+      <category>research</category>
+      <description>A paper on improving point tracking in video using diffusion transformers, without more training. Clever designs enhance existing models' accuracy. The approach is cutting-edge but limited to those familiar with video processing.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Multiple LLM systems exhibit robust semantic collapse</title>
+      <link>https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D</link>
+      <guid isPermaLink="false">pepite-548cb04feea54d2d</guid>
+      <pubDate>Thu, 03 Dec 2026 20:59:44 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion on how many AI models start failing because their semantic consistency drops. Insightful for those maintaining large systems. But, without a clear fix suggested, it remains more of a thoughtful warning.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights</title>
+      <link>http://arxiv.org/abs/2612.05434v1</link>
+      <guid isPermaLink="false">pepite-3afa54fc47302eb0</guid>
+      <pubDate>Thu, 03 Dec 2026 10:30:28 +0000</pubDate>
+      <category>research</category>
+      <description>A paper introducing Weights2Fix, a new way to fix AI models without retraining. Uses a language model to directly edit network weights. It's a novel approach but not yet tested widely beyond research setups.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech</title>
+      <link>http://arxiv.org/abs/2612.05410v1</link>
+      <guid isPermaLink="false">pepite-390b2865e8efce68</guid>
+      <pubDate>Thu, 03 Dec 2026 10:17:30 +0000</pubDate>
+      <category>research</category>
+      <description>Research on a speech model that learns like humans—listening before reading. Caesura can bring more natural-sounding speech from AI. But the model is large and needs a lot of data and setup.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid isPermaLink="false">pepite-dbb2285f26a4166a</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>models</category>
+      <description>A post about cutting-edge AI intelligence being available on devices like smartphones. Great for people needing fast, local AI without cloud dependency. The details on availability and practical setup are still emerging.
+
+— via Hugging Face</description>
+    </item>
+    <item>
+      <title>Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture</title>
+      <link>https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/</link>
+      <guid isPermaLink="false">pepite-bc03e88ddc9c60d5</guid>
+      <pubDate>Thu, 03 Dec 2026 22:22:58 +0000</pubDate>
+      <category>agents</category>
+      <description>NVIDIA's blog post on scaling data for AI agents emphasizes their hardware support. Useful for firms building AI with large data. Yet, without clear examples, more generic guidance needs further interpretation.
+
+— via NVIDIA</description>
+    </item>
+    <item>
       <title>Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake</title>
       <link>https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/</link>
       <guid isPermaLink="false">pepite-815e8581e9efb5b6</guid>
@@ -1362,145 +1502,5 @@
       <description>A research paper on preventing object penetration in interactive video models. It introduces Benchmark models to test and improve this capability. This remains more of an experimental framework, geared towards developers and researchers.
 
 — via arXiv</description>
-    </item>
-    <item>
-      <title>SUPERVISE: A Unified Framework for Standardized and Reproducible Superpixel Evaluation</title>
-      <link>http://arxiv.org/abs/2611.27753v1</link>
-      <guid isPermaLink="false">pepite-f87b75862cdd3295</guid>
-      <pubDate>Fri, 20 Nov 2026 15:43:13 +0000</pubDate>
-      <category>finance</category>
-      <description>A paper presenting SUPERVISE, a framework for comparing superpixel segmentation methods. It aims to standardize evaluations in computer vision. Expect it to suit those deeply embedded in the image processing community rather than casual users.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>AutoOntologyBench: A Task-Grounded Benchmark for Agentic Knowledge Engineering</title>
-      <link>http://arxiv.org/abs/2611.27734v1</link>
-      <guid isPermaLink="false">pepite-ac1292f162e0ff43</guid>
-      <pubDate>Fri, 20 Nov 2026 15:29:27 +0000</pubDate>
-      <category>finance</category>
-      <description>A paper on AutoOntologyBench, a benchmark for knowledge engineering by autonomous agents. It seeks to assess the value of auto-generated knowledge structures. It's primarily a tool for researchers, not something to plug into current systems just yet.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Select Styling Specimens</title>
-      <link>https://simonwillison.net/2026/Nov/22/select-styling/</link>
-      <guid isPermaLink="false">pepite-8cc270b184708c4b</guid>
-      <pubDate>Sun, 22 Nov 2026 19:45:06 +0000</pubDate>
-      <category>models</category>
-      <description>A blog about select box styling across browsers, showcasing consistent design patterns. It highlights how CSS can help achieve a unified style. However, it mainly benefits frontend developers focused on web aesthetics.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>Meta TLX Brings Warp-Group GPU Control to Triton on Hopper, Blackwell, AMD</title>
-      <link>https://www.marktechpost.com/2026/11/23/meta-tlx-triton-low-level-extensions/</link>
-      <guid isPermaLink="false">pepite-bd9a62b5020e65d2</guid>
-      <pubDate>Mon, 23 Nov 2026 08:24:57 +0000</pubDate>
-      <category>models</category>
-      <description>An article on Meta's TLX, adding advanced GPU control to Triton. It's relevant for high-performance computing on specific GPUs. The complexity might be high for those without a deep computer science background.
-
-— via MarkTechPost</description>
-    </item>
-    <item>
-      <title>GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude</title>
-      <link>https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/</link>
-      <guid isPermaLink="false">pepite-0cbda05d55dc00f2</guid>
-      <pubDate>Sun, 22 Nov 2026 09:41:37 +0000</pubDate>
-      <category>models</category>
-      <description>GPT-6.2 Astra and Sol are faster but less transparent compared to Claude. These AI models give succinct answers but aren't great at explaining their reasoning. You trade off detail for speed here.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Nvidia researchers argue huge AI context windows are a dead end</title>
-      <link>https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/</link>
-      <guid isPermaLink="false">pepite-f5a6d06d7d43a3a7</guid>
-      <pubDate>Sat, 21 Nov 2026 16:23:45 +0000</pubDate>
-      <category>models</category>
-      <description>Nvidia is rethinking huge AI contexts. They argue for periodic summaries and keyword searches to reduce costs and errors. It’s noteworthy, but the new methods may not yet fit all use cases.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Here are the top AI agents that can live in your text messages</title>
-      <link>https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/</link>
-      <guid isPermaLink="false">pepite-6ccebafcdf30c270</guid>
-      <pubDate>Sat, 21 Nov 2026 17:00:00 +0000</pubDate>
-      <category>agents</category>
-      <description>We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>A tale of two Nvidias</title>
-      <link>https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/</link>
-      <guid isPermaLink="false">pepite-a1abc1ba2744afcb</guid>
-      <pubDate>Sat, 21 Nov 2026 21:07:42 +0000</pubDate>
-      <category>other</category>
-      <description>We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>New open model Inkling 2 Mini thinks in loops to solve problems with fewer words and still runs on a laptop</title>
-      <link>https://the-decoder.com/new-open-model-inkling-2-mini-thinks-in-loops-to-solve-problems-with-fewer-words-and-still-runs-on-a-laptop/</link>
-      <guid isPermaLink="false">pepite-101fc3518e5fa5d3</guid>
-      <pubDate>Sat, 21 Nov 2026 10:33:02 +0000</pubDate>
-      <category>models</category>
-      <description>Inkling 2 Mini is a compact AI model that uses loops to do more with less output. It’s designed to work efficiently even on a laptop. However, it’s not as resource-packed as larger counterparts.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Data Processing Incidents on Inference Providers</title>
-      <link>https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/</link>
-      <guid isPermaLink="false">pepite-98cc39dcca8f9290</guid>
-      <pubDate>Sun, 22 Nov 2026 02:14:14 +0000</pubDate>
-      <category>repos</category>
-      <description>There's a discussion brewing about data issues with AI service providers. It digs into the privacy and security incidents occurring during AI processing tasks. The big worry here: using these services might expose your data to unwanted eyes.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Pandex – Official European Law for AI Agents, over MCP</title>
-      <link>https://www.pandex.io</link>
-      <guid isPermaLink="false">pepite-2ec2a78e4aa2da40</guid>
-      <pubDate>Sat, 21 Nov 2026 20:47:41 +0000</pubDate>
-      <category>agents</category>
-      <description>Pandex is Europe's formal approach to regulating AI agents. It sets official rules for managing AI in various domains. The catch: it's complex and could impact AI deployment speed.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>christinesoft17/claude-desktop-app-win</title>
-      <link>https://github.com/christinesoft17/claude-desktop-app-win</link>
-      <guid isPermaLink="false">pepite-dc3b27cd6796a175</guid>
-      <pubDate>Sat, 21 Nov 2026 15:49:48 +0000</pubDate>
-      <category>repos</category>
-      <description>A new desktop app brings the Claude AI assistant to Windows. It’s designed for easy conversation and document analysis right on your desktop. Be aware, though: it's only for Windows users, leaving macOS folks out of the loop.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>mankidev/antialgorithm</title>
-      <link>https://github.com/mankidev/antialgorithm</link>
-      <guid isPermaLink="false">pepite-e7449f6d1cc057b6</guid>
-      <pubDate>Sat, 14 Nov 2026 09:48:23 +0000</pubDate>
-      <category>repos</category>
-      <description>AntiAlgorithm is a creative plugin for AI writing projects. It helps generate more unique outputs by systematically exploring different creative options. It’s still in progress so expect tweaks and changes along the way.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>Show HN: I made a PS1 style racing game</title>
-      <link>https://outpostracer.com</link>
-      <guid isPermaLink="false">pepite-24d8d08af71a62e6</guid>
-      <pubDate>Sat, 21 Nov 2026 13:47:45 +0000</pubDate>
-      <category>models</category>
-      <description>Hey folks, was bored with work this week so with the help of chatgpt I built a ps1 style retro racing game. Let me know what you think! It's pulling 36pts/day — real momentum for something this new, not a one-day spike.
-
-— via Hacker News</description>
     </item>
 </channel></rss>
