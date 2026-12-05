@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>OpenAI's latest AI models can now break into a complex simulated network without any human help</title>
+      <link>https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/</link>
+      <guid isPermaLink="false">pepite-cbb1a4f0811584d7</guid>
+      <pubDate>Sat, 05 Dec 2026 10:29:04 +0000</pubDate>
+      <category>models</category>
+      <description>OpenAI's latest models successfully breach a complex simulated network. Highlights models’ advancing autonomous capabilities in cybersecurity contexts. But, the testing is not real-world, limiting immediate practical use.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.</title>
+      <link>https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/</link>
+      <guid isPermaLink="false">pepite-a44dfd924a6c54a5</guid>
+      <pubDate>Sat, 05 Dec 2026 02:53:58 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic shares its training curves alongside OpenAI. Useful for those tracking how models evolve with training data exposure. Without detailed technical data, it's more for interest than direct application.
+
+— via Latent Space</description>
+    </item>
+    <item>
+      <title>OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption</title>
+      <link>https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/</link>
+      <guid isPermaLink="false">pepite-ac261975db694c73</guid>
+      <pubDate>Sat, 05 Dec 2026 10:50:03 +0000</pubDate>
+      <category>other</category>
+      <description>OpenAI rebuts a claim about a breakthrough in cryptography. Highlights how rumors can sway markets despite lacking evidence. Purely speculative without actionable outcomes from the subject matter.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Anthropic refuses to give the UK Parliament an unredacted METR safety report</title>
+      <link>https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/</link>
+      <guid isPermaLink="false">pepite-4afda85687d2eb5e</guid>
+      <pubDate>Sat, 05 Dec 2026 10:12:38 +0000</pubDate>
+      <category>other</category>
+      <description>Anthropic withholds full safety report citing trade secrets. The refusal illustrates ongoing debates about transparency vs. competitive edge in AI development. Little direct impact on immediate AI deployment or strategy.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>okimesem1983/blender-ai-mcp-addon</title>
+      <link>https://github.com/okimesem1983/blender-ai-mcp-addon</link>
+      <guid isPermaLink="false">pepite-7195e555006507a8</guid>
+      <pubDate>Fri, 04 Dec 2026 15:18:15 +0000</pubDate>
+      <category>repos</category>
+      <description>A new Blender add-on to automate 3D tasks with AI. It helps you manage your scene setup, arrange objects, and more via direct interaction or by setting up a sequence of tasks. However, it runs tasks one by one, so it's not for real-time changes.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>rinbayconra1977/mit-institute-free-ai-api</title>
+      <link>https://github.com/rinbayconra1977/mit-institute-free-ai-api</link>
+      <guid isPermaLink="false">pepite-b80ca18d8dd9f62a</guid>
+      <pubDate>Fri, 04 Dec 2026 15:01:52 +0000</pubDate>
+      <category>repos</category>
+      <description>MIT offers a free plug-and-play AI API with models like Claude and GPT. It’s easy to integrate into projects, with a simple setup process via PowerShell. The limitation: it's part of a research initiative, so expect few bells and whistles.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>C64 3D first person game written in assembly by an LLM</title>
+      <link>https://github.com/needlestack/lest-c64</link>
+      <guid isPermaLink="false">pepite-1e691be06c5650c9</guid>
+      <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion about a 3D game coded in assembly for the C64 by an AI. This shows AI's growing capability to engage in niche coding tasks. It's an interesting experiment but not indicative of mainstream software development trends.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"</title>
+      <link>https://futurism.com/artificial-intelligence/openai-financial-trouble</link>
+      <guid isPermaLink="false">pepite-7b58b78a4b0b7874</guid>
+      <pubDate>Fri, 04 Dec 2026 04:14:12 +0000</pubDate>
+      <category>finance</category>
+      <description>A talk on OpenAI’s financial challenges amidst changing market conditions. It sheds light on potential shifts in AI investment landscapes. No practical takeaway, but it's a reminder of the industry's volatility.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Show HN: AI tools that run in browser via WebGPU with no uploads</title>
+      <link>https://offlaneai.com/</link>
+      <guid isPermaLink="false">pepite-a251d19f2203720b</guid>
+      <pubDate>Fri, 04 Dec 2026 20:58:12 +0000</pubDate>
+      <category>other</category>
+      <description>Discussion about AI tools that run entirely in the browser with WebGPU. Great for remote or bandwidth-limited work as it doesn’t require server uploads. Still, only useful if your browser supports WebGPU, which isn't universal yet.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Fantastic ML Discoveries and Where to Find Them</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/05/fantasticml/</link>
+      <guid isPermaLink="false">pepite-44c0526242f46b2a</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <category>research</category>
+      <description>A blog post tackles verification challenges in machine learning breakthroughs. It aims to fill the gap with a robust benchmark for solid evaluation. The focus remains on theoretical settings, with minimal immediate tools for everyday builders.
+
+— via BAIR</description>
+    </item>
+    <item>
+      <title>PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers</title>
+      <link>http://arxiv.org/abs/2612.06258v1</link>
+      <guid isPermaLink="false">pepite-a17c6f6e95bb91ee</guid>
+      <pubDate>Thu, 03 Dec 2026 18:46:05 +0000</pubDate>
+      <category>finance</category>
+      <description>A paper presenting a dataset to compare large language models' following instructions fairly. It establishes common criteria essential for unbiased evaluation. Currently, it’s a resource aimed more at researchers than practitioners.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>November sponsors-only newsletter</title>
+      <link>https://simonwillison.net/2026/Dec/4/november/</link>
+      <guid isPermaLink="false">pepite-0c039545bb56cf51</guid>
+      <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
+      <category>agents</category>
+      <description>I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis…
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning</title>
+      <link>http://arxiv.org/abs/2612.06066v1</link>
+      <guid isPermaLink="false">pepite-d36cc07f3b8d7127</guid>
+      <pubDate>Thu, 03 Dec 2026 16:57:02 +0000</pubDate>
+      <category>finance</category>
+      <description>A new approach to improve reasoning in neuroimaging tasks through adaptive techniques. Offers promising accuracy improvements in research settings. Right now, focused specifically on niche tasks, not broader AI applications.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>How Netflix Sees Inside GenAI Requests</title>
+      <link>https://netflixtechblog.medium.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss-c3aeaf49d8a4------2</link>
+      <guid isPermaLink="false">pepite-6c0f7992375997f7</guid>
+      <pubDate>Sat, 05 Dec 2026 05:54:19 +0000</pubDate>
+      <category>agents</category>
+      <description>Netflix discusses how they track GenAI request contexts for better analysis. This helps them optimize AI interaction more effectively. However, turning detailed inspections into practical analytics still has its challenges.
+
+— via Netflix Tech</description>
+    </item>
+    <item>
       <title>OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators</title>
       <link>https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/</link>
       <guid isPermaLink="false">pepite-1f43fc29b9158c2d</guid>
@@ -1360,146 +1500,6 @@
       <pubDate>Mon, 23 Nov 2026 17:02:00 +0000</pubDate>
       <category>research</category>
       <description>LatentParse is a concept for enhancing spatial reasoning by parsing visual data, skipping the training step. It's innovative for multimodal models, especially where explicit spatial awareness is vital. Currently, it’s just theoretical with no ready-to-use code.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>SPROUT: Predicting Objective-Grounded Prompt Utility for Efficient Text-to-Image Preference Tuning</title>
-      <link>http://arxiv.org/abs/2611.31163v1</link>
-      <guid isPermaLink="false">pepite-1eefa223f10c8b9e</guid>
-      <pubDate>Mon, 23 Nov 2026 18:24:33 +0000</pubDate>
-      <category>research</category>
-      <description>SPROUT aims to optimize prompt usage for more efficient text-to-image model tuning. This framework for prompt selection promises to economize your compute allocation. However, implementing it requires understanding complex model tuning dynamics.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>datasette-charts 0.2a0</title>
-      <link>https://simonwillison.net/2026/Nov/24/datasette-charts/</link>
-      <guid isPermaLink="false">pepite-3b1f8072ba2915b1</guid>
-      <pubDate>Tue, 24 Nov 2026 04:24:29 +0000</pubDate>
-      <category>research</category>
-      <description>Datasette-charts plugin now creates charts from chat requests. It's a neat way to turn chat interactions into visual data insights. Just be prepared to navigate integration with Datasette and GitHub sign-ins.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>datasette-agent 0.7a1</title>
-      <link>https://simonwillison.net/2026/Nov/24/datasette-agent/</link>
-      <guid isPermaLink="false">pepite-f3349335f15c963a</guid>
-      <pubDate>Tue, 24 Nov 2026 03:45:57 +0000</pubDate>
-      <category>research</category>
-      <description>Datasette-agent update allows better page navigation with iframe side panels. It eases workflow for interacting with various Datasette plugins. It’s a minor but useful upgrade if you’re already using Datasette.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>Why Does Voice AI Still Struggle With Kenyans’ Speech?</title>
-      <link>https://spectrum.ieee.org/swahili-speech-recognition</link>
-      <guid isPermaLink="false">pepite-1a5058e6eb20b5d2</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:03 +0000</pubDate>
-      <category>research</category>
-      <description>AI still struggles with Kenyan speech due to language mixing and environmental noise. Recognition tech needs to broaden sample diversity. Current solutions work but aren't universally effective across real-world speech variances.
-
-— via IEEE Spectrum AI</description>
-    </item>
-    <item>
-      <title>AI coding agents ace isolated tests but complete fewer than one in ten tasks in a simulated workplace</title>
-      <link>https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/</link>
-      <guid isPermaLink="false">pepite-ea4ec8bb42c1fcbf</guid>
-      <pubDate>Sun, 22 Nov 2026 15:15:48 +0000</pubDate>
-      <category>agents</category>
-      <description>A report showing that AI coding tools perform well in isolation but struggle in collaborative environments. It offers insight into the current gaps in AI productivity in real-world tasks. The limitation is clear — AI still needs improvements to match human teamwork capabilities.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Perplexity's new Monitor API turns web search from a one-off query into a nonstop watchdog</title>
-      <link>https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/</link>
-      <guid isPermaLink="false">pepite-141d3e3e6383c48f</guid>
-      <pubDate>Sun, 22 Nov 2026 14:20:28 +0000</pubDate>
-      <category>agents</category>
-      <description>Perplexity's new Monitor API provides continuous web search monitoring with change alerts. It helps streamline processes that need timely updates. However, it may not be a fit for projects that don't rely on constant web updates.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO</title>
-      <link>https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/</link>
-      <guid isPermaLink="false">pepite-914bb147d0bf37ce</guid>
-      <pubDate>Mon, 23 Nov 2026 01:25:53 +0000</pubDate>
-      <category>finance</category>
-      <description>An article detailing major investments in Anthropic before its IPO, showing confidence in AI startups. These insights are crucial for those tracking AI market trends. But it's mainly for investors, not practitioners looking for immediate technical takeaways.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>OpenAI’s chief scientist has thoughts on how to limit AI development</title>
-      <link>https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/</link>
-      <guid isPermaLink="false">pepite-05744626c0d61baf</guid>
-      <pubDate>Sun, 22 Nov 2026 21:14:07 +0000</pubDate>
-      <category>other</category>
-      <description>A TechCrunch post discussing thoughts from OpenAI's chief scientist on regulating AI speed development. It targets policy-makers and strategists interested in AI governance. The drawback? There's more theory than direct application here.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</title>
-      <link>https://z.ai/blog/glm-5.4</link>
-      <guid isPermaLink="false">pepite-ec5c97c26c2c8d74</guid>
-      <pubDate>Mon, 23 Nov 2026 10:06:43 +0000</pubDate>
-      <category>models</category>
-      <description>A blog post about GLM-5.4, introducing a new type of neural network called a Loop Transformer. This could make models better at handling repeated tasks, a common hurdle in AI. The catch? It's still early days — expect more talk than code for now.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Cloudcode04/runway-ml-pro-win</title>
-      <link>https://github.com/Cloudcode04/runway-ml-pro-win</link>
-      <guid isPermaLink="false">pepite-ed553872c468707d</guid>
-      <pubDate>Sat, 21 Nov 2026 15:17:17 +0000</pubDate>
-      <category>repos</category>
-      <description>An open-source setup guide for Runway ML Pro on Windows, for AI-powered video creation. It brings powerful media generation tools to more users by supporting Windows 10 and 11. However, it might be overwhelming for complete newcomers due to the advanced features.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>Morriswawan05/elevenlabs-pro-win</title>
-      <link>https://github.com/Morriswawan05/elevenlabs-pro-win</link>
-      <guid isPermaLink="false">pepite-296c49da81ecf105</guid>
-      <pubDate>Sat, 21 Nov 2026 14:47:10 +0000</pubDate>
-      <category>repos</category>
-      <description>A GitHub repo for setting up ElevenLabs Pro on Windows, which specializes in AI voice synthesis and cloning. This makes high-quality text-to-speech accessible for users on Windows. The downside is that mastering voice cloning capabilities will take some practice.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts</title>
-      <link>https://arxiv.org/abs/2606.14068</link>
-      <guid isPermaLink="false">pepite-7594d5062149875f</guid>
-      <pubDate>Sun, 22 Nov 2026 09:18:36 +0000</pubDate>
-      <category>models</category>
-      <description>A discussion exploring potential biases in AI when evaluating gender differences in moral conflict scenarios. Understanding these biases is vital to build fairer AI systems. The limitation? It’s a study, meaning it offers insights but not immediate solutions.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Show HN: I built a game where you are an LLM's subagent</title>
-      <link>https://github.com/gulivan/worker755</link>
-      <guid isPermaLink="false">pepite-db49a7dfd4c31bb0</guid>
-      <pubDate>Sun, 22 Nov 2026 13:56:58 +0000</pubDate>
-      <category>agents</category>
-      <description>A game on GitHub where players act as subagents to an AI model. It provides a fun way to explore AI decision-making processes. Just know it's more for educational play than serious application or analysis.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Non-penetrating World Models</title>
-      <link>http://arxiv.org/abs/2611.27963v1</link>
-      <guid isPermaLink="false">pepite-8b3d60b749c5568d</guid>
-      <pubDate>Fri, 20 Nov 2026 18:44:57 +0000</pubDate>
-      <category>finance</category>
-      <description>A research paper on preventing object penetration in interactive video models. It introduces Benchmark models to test and improve this capability. This remains more of an experimental framework, geared towards developers and researchers.
 
 — via arXiv</description>
     </item>
