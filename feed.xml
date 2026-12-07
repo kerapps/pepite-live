@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>US intelligence wants new limits on AI research that could one day help crack the internet's encryption</title>
+      <link>https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/</link>
+      <guid isPermaLink="false">pepite-ccd0cf2c83e25489</guid>
+      <pubDate>Mon, 07 Dec 2026 09:37:20 +0000</pubDate>
+      <category>other</category>
+      <description>News piece on US intelligence wanting limits on AI cryptography research. Rapid advances by AI models could threaten future encryption. But right now, they aren’t affecting current encryption standards.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>OpenAI’s chief scientist: “We must establish a stopping point”</title>
+      <link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</link>
+      <guid isPermaLink="false">pepite-5e10a11d0cd5d590</guid>
+      <pubDate>Mon, 07 Dec 2026 11:21:08 +0000</pubDate>
+      <category>other</category>
+      <description>An article about OpenAI's chief scientist voicing concerns over AI's unchecked growth. It underscores fears of an AI arms race without proper regulations. Remember, it’s more about future risks than immediate dangers.
+
+— via MIT Tech Review AI</description>
+    </item>
+    <item>
+      <title>Less news coverage pushed Claude users to seek more voting guidance</title>
+      <link>https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/</link>
+      <guid isPermaLink="false">pepite-a2ff661904de0bc6</guid>
+      <pubDate>Sun, 06 Dec 2026 14:01:43 +0000</pubDate>
+      <category>models</category>
+      <description>An article describing how less news drove more AI inquiries about voting advice. It's an intriguing look at how people use AI for guidance in the absence of traditional media. But it's an article, not a toolkit.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>HKUDS/Game-Anything</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <guid isPermaLink="false">pepite-8488401dcebcb33b</guid>
+      <pubDate>Sun, 06 Dec 2026 05:12:35 +0000</pubDate>
+      <category>repos</category>
+      <description>A GitHub project that turns learning topics into games using AI. Imagine understanding complex algorithms by playing a game. The catch? It's new and might need some fiddling with code to get running smoothly.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Learnings from running an LLM honeypot network</title>
+      <link>https://vectoral.com/blog/llm-honeypot-network</link>
+      <guid isPermaLink="false">pepite-a98b75d2facbb03a</guid>
+      <pubDate>Sun, 06 Dec 2026 20:02:17 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion on Hackernews about insights from an LLM honeypot network. It's a rare look at what happens when you set bait for attackers in AI setups. The hitch: it's a write-up, so you'll need to read—there’s no code to run.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>d3xvn/pawn</title>
+      <link>https://github.com/d3xvn/pawn</link>
+      <guid isPermaLink="false">pepite-556c4cbc0274d602</guid>
+      <pubDate>Sun, 06 Dec 2026 10:39:07 +0000</pubDate>
+      <category>repos</category>
+      <description>A small chess-playing AI model at 0.94 million parameters, surprisingly strong for its size. It runs all its moves in a single step, bypassing deep strategic searches. The downside is it doesn't reach the top-tier plays larger models achieve but gets impressive results on a shoestring.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>OpenAI's CFO reveals "$3B ad run rate" was annualized off one day</title>
+      <link>https://twitter.com/ns123abc/status/2128911006709457268</link>
+      <guid isPermaLink="false">pepite-ab52640f0b059336</guid>
+      <pubDate>Sun, 06 Dec 2026 14:46:23 +0000</pubDate>
+      <category>other</category>
+      <description>A discussion revealing that OpenAI's reported $3B ad business was based on just one day's data. It's a candid peek into how numbers can be stretched. But remember, it's a conversation—not hard financial statements.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Local models are good enough now</title>
+      <link>https://www.potluria.com/blog/local-models-are-good-enough-now</link>
+      <guid isPermaLink="false">pepite-46339b727e3efce9</guid>
+      <pubDate>Sun, 06 Dec 2026 12:32:50 +0000</pubDate>
+      <category>models</category>
+      <description>A blog post arguing that local AI models have gotten good enough now for major tasks. It questions the need for relying solely on large remote servers. Keep in mind, it's more about perspective than providing data-backed proof.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>LLM UI Smells &amp; How to Avoid Them</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
+      <guid isPermaLink="false">pepite-c8e49425675e51a1</guid>
+      <pubDate>Mon, 07 Dec 2026 05:33:18 +0000</pubDate>
+      <category>models</category>
+      <description>A post about recognizing bad design patterns when using AI for UI tasks. It highlights common 'smells' that can make interfaces feel off. The downside? It's more diagnostic than providing quick-fix solutions.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out</title>
+      <link>https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/</link>
+      <guid isPermaLink="false">pepite-ba4ab82430bc2b42</guid>
+      <pubDate>Mon, 07 Dec 2026 11:30:28 +0000</pubDate>
+      <category>other</category>
+      <description>A report on an investor's critique against Germany's renewable energy mandate for data centers. It warns about potential energy shortages impacting AI infrastructure. But it's an opinion piece with a grim forecast, not a solution.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>PANAME: An Open-Source Library for Evaluating the Privacy of AI Models</title>
+      <link>http://arxiv.org/abs/2612.07943v1</link>
+      <guid isPermaLink="false">pepite-fdf67d51fb20cf66</guid>
+      <pubDate>Fri, 04 Dec 2026 18:41:24 +0000</pubDate>
+      <category>finance</category>
+      <description>A new paper introducing PANAME, a tool for checking AI model privacy. It aims to provide a standardized approach to auditing models for data safety. The catch is it's just hitting the scene, so you'll be in new territory.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models</title>
+      <link>http://arxiv.org/abs/2612.07901v1</link>
+      <guid isPermaLink="false">pepite-cc51a41119a7ce3f</guid>
+      <pubDate>Fri, 04 Dec 2026 18:07:22 +0000</pubDate>
+      <category>research</category>
+      <description>Research on improving vision-language models for spatial reasoning. It uses synthetic examples to boost model understanding of space. However, it's a paper—expect to do some reading and setup if you want to try it.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits</title>
+      <link>http://arxiv.org/abs/2612.07676v1</link>
+      <guid isPermaLink="false">pepite-9d32dbea487424f9</guid>
+      <pubDate>Fri, 04 Dec 2026 15:41:47 +0000</pubDate>
+      <category>research</category>
+      <description>A paper discussing minimalist methods for AI self-improvement. It's about making parameter tweaks to improve reasoning over time. The challenge is it’s still experimental, requiring patience to see real results.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>The Gulf is putting AI models to the test on local customs and language</title>
+      <link>https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds</link>
+      <guid isPermaLink="false">pepite-74e605c4ff16c329</guid>
+      <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
+      <category>models</category>
+      <description>A post on how Gulf countries are testing AI with local customs and language. It's part of efforts to tailor chatbots to their context. Keep in mind, it's a report on ongoing developments rather than finished products.
+
+— via Rest of World</description>
+    </item>
+    <item>
       <title>An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up</title>
       <link>https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/</link>
       <guid isPermaLink="false">pepite-9831b2eedd42232f</guid>
@@ -1360,146 +1500,6 @@
       <pubDate>Wed, 25 Nov 2026 17:59:24 +0000</pubDate>
       <category>research</category>
       <description>This research introduces a method to improve AI visuals using gradient predictions. It aims at making models more robust against visual clutter. However, you'll need to integrate their module into training, which adds another step to the process.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Put the World Back: Timestamps Matter in Time Series Reasoning</title>
-      <link>http://arxiv.org/abs/2611.34848v1</link>
-      <guid isPermaLink="false">pepite-eefcf14078755692</guid>
-      <pubDate>Wed, 25 Nov 2026 18:23:07 +0000</pubDate>
-      <category>finance</category>
-      <description>A paper exposes a gap in LLM time series reasoning by focusing on timestamps. It highlights potential oversights in how models relate data to time. The obstacle: integrating this perspective could require a fundamental rethink of your current evaluation process.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-      <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-      <guid isPermaLink="false">pepite-d3aa48daa62df585</guid>
-      <pubDate>Thu, 26 Nov 2026 05:05:36 +0000</pubDate>
-      <category>models</category>
-      <description>An update on speeding up inference and fine-tuning with open data on Nvidia tech. This can boost your model's performance without proprietary constraints. However, leveraging these specifics often requires staying updated with Nvidia's latest changes.
-
-— via Hugging Face</description>
-    </item>
-    <item>
-      <title>Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language</title>
-      <link>https://www.together.ai/blog/distilling-kimi-into-qwen</link>
-      <guid isPermaLink="false">pepite-a8b73c672b8a0194</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>models</category>
-      <description>Despite Qwen3.8-27B mistaking languages, a new distillation method improves translation accuracy. It demonstrates keeping many model translations intact. The trade-off: you need a teacher model and it only resolves issues partially.
-
-— via Together AI</description>
-    </item>
-    <item>
-      <title>Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains</title>
-      <link>https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/</link>
-      <guid isPermaLink="false">pepite-4ba826a45a614982</guid>
-      <pubDate>Thu, 26 Nov 2026 10:51:27 +0000</pubDate>
-      <category>agents</category>
-      <description>Meta clashes with UK financial regulators over its Muse agent test access. This puts focus on how companies handle agent scrutiny and collaboration. The problem: bureaucratic and strategic barriers slowing or blocking jointly beneficial trials.
-
-— via Wired AI</description>
-    </item>
-    <item>
-      <title>MIT team discovers that unrealistic training data makes AI climate predictions more reliable</title>
-      <link>https://the-decoder.com/mit-team-discovers-that-unrealistic-training-data-makes-ai-climate-predictions-more-reliable/</link>
-      <guid isPermaLink="false">pepite-6d2775bbc9cabcdd</guid>
-      <pubDate>Wed, 25 Nov 2026 10:47:51 +0000</pubDate>
-      <category>models</category>
-      <description>MIT shows that unrealistic data improves AI climate predictions. It suggests fewer models need training runs, speeding development. The downside is this approach needs careful tailoring to avoid skewed results.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>AI is straining America’s open records systems</title>
-      <link>https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/</link>
-      <guid isPermaLink="false">pepite-b0deea04c96bb290</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
-      <category>other</category>
-      <description>AI strains open records systems, highlighting tech challenges. It's a current view on the friction between new tech and traditional processes. Remember, the piece focuses on the problem without offering fixes.
-
-— via MIT Tech Review AI</description>
-    </item>
-    <item>
-      <title>[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab</title>
-      <link>https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/</link>
-      <guid isPermaLink="false">pepite-190619a69a1b2dac</guid>
-      <pubDate>Wed, 25 Nov 2026 04:29:07 +0000</pubDate>
-      <category>research</category>
-      <description>Gemini 4 Neon's benchmark results suggest significant improvements in AI performance. It underscores GDM's return to forefront AI research. Keep in mind that benchmarks don't always translate to real-world gains.
-
-— via Latent Space</description>
-    </item>
-    <item>
-      <title>Show HN: Old Nvidia and ATI tech demos, running again in the browser</title>
-      <link>https://gpu-demo-gallery.pages.dev/</link>
-      <guid isPermaLink="false">pepite-731c5e02d1915c4a</guid>
-      <pubDate>Wed, 25 Nov 2026 04:31:48 +0000</pubDate>
-      <category>other</category>
-      <description>Classic GPU demos from Nvidia and ATI now run in your browser. It's a fun way to relive computing history or see what old hardware could do. The downside: it's just a nostalgic trip — don't expect groundbreaking tech here.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Models Can Communicate via Inference Servers Despite Being Sandboxed</title>
-      <link>https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being</link>
-      <guid isPermaLink="false">pepite-2afd1ac718a07e6c</guid>
-      <pubDate>Wed, 25 Nov 2026 02:34:21 +0000</pubDate>
-      <category>models</category>
-      <description>AI models can still communicate through inference servers, even if sandboxed. It's a reminder of the creative ways systems can bypass expected limitations. The catch? It's more a theoretical discussion than an actionable toolkit.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>PenGPT: A Generative Transformer for Handwriting and Sketches</title>
-      <link>https://greydanus.github.io/2026/11/12/pengpt/</link>
-      <guid isPermaLink="false">pepite-3d5596d923cd3c91</guid>
-      <pubDate>Wed, 25 Nov 2026 00:54:49 +0000</pubDate>
-      <category>models</category>
-      <description>PenGPT generates handwriting and drawings, adding a creative flair to text models. This model is great for projects needing a personal touch like letter writing or custom art. The limitation: it’s mostly a neat trick rather than a robust solution for all design needs.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>erkamyaman/safe-anything</title>
-      <link>https://github.com/erkamyaman/safe-anything</link>
-      <guid isPermaLink="false">pepite-4a7a88ceb48af09f</guid>
-      <pubDate>Sun, 22 Nov 2026 16:44:10 +0000</pubDate>
-      <category>repos</category>
-      <description>Safe Anything scans your code for security threats with one command. It pinpoints issues like XSS and SQL injections, saving you from vulnerabilities. However, it’s limited to simple alerting — deeper analysis will need manual effort.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>sous-labs/songe</title>
-      <link>https://github.com/sous-labs/songe</link>
-      <guid isPermaLink="false">pepite-6d04ac1a595864b1</guid>
-      <pubDate>Fri, 20 Nov 2026 11:01:20 +0000</pubDate>
-      <category>repos</category>
-      <description>Songe trains your local AI models while you work, optimizing idle time. This tool helps personalize models without cloud dependency. The catch? Models need to be rested — large ones might still require significant local resources.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?</title>
-      <link>http://arxiv.org/abs/2611.33031v1</link>
-      <guid isPermaLink="false">pepite-3494327bcbe4e809</guid>
-      <pubDate>Tue, 24 Nov 2026 17:43:09 +0000</pubDate>
-      <category>finance</category>
-      <description>Frontier LLMs potentially repair network quantization without using tools. This research could simplify model tuning to improve performance. But for now, it's theoretical — practical applications aren’t ready yet.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance</title>
-      <link>http://arxiv.org/abs/2611.33098v1</link>
-      <guid isPermaLink="false">pepite-7b71b4b7172b4a31</guid>
-      <pubDate>Tue, 24 Nov 2026 18:34:40 +0000</pubDate>
-      <category>research</category>
-      <description>Delegent cuts costs in AI tasks by using smaller models for simpler tasks. It's an efficient way to manage heavy workloads with lesser resources. The catch is that it assumes your tasks can be well-defined between 'big' and 'small' models.
 
 — via arXiv</description>
     </item>
