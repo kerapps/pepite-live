@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>Anthropic tells companies to check whether simple code will do before building an AI agent</title>
+      <link>https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/</link>
+      <guid isPermaLink="false">pepite-c06e0feab8be9a53</guid>
+      <pubDate>Tue, 08 Dec 2026 13:11:17 +0000</pubDate>
+      <category>agents</category>
+      <description>Anthropic advises companies to consider simple scripts before building full AI solutions. It's a cost-effective and quick way to solve problems without overcomplicating the process. The challenge is deciding when simple code isn't enough.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Inco AI wants to speed up AI inference using, you guessed it, AI agents</title>
+      <link>https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/</link>
+      <guid isPermaLink="false">pepite-0d0d957bf34b785e</guid>
+      <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
+      <category>finance</category>
+      <description>Inco AI uses AI agents to improve the performance of other AI systems, making them run faster and cheaper. This could optimize processes across fields by saving time and resources. However, the cutting-edge hardware it requires can be costly and exclusive.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Cohere's Transcribe 2 tops open-weight speech recognition benchmarks</title>
+      <link>https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/</link>
+      <guid isPermaLink="false">pepite-6295300764c05637</guid>
+      <pubDate>Mon, 07 Dec 2026 18:34:50 +0000</pubDate>
+      <category>research</category>
+      <description>Cohere's Transcribe 2 models lead in open benchmarks for speech recognition. These models offer top-notch accuracy and are accessible for development. Despite the promise, running them at full potential needs powerful infrastructure.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Local LLM Development is here?</title>
+      <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</link>
+      <guid isPermaLink="false">pepite-6bb2beb5cd166bf8</guid>
+      <pubDate>Tue, 08 Dec 2026 11:43:29 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion about developing AI models directly on your machine, rather than relying on cloud services. This changes the game by letting you work without internet limitations or privacy concerns. But, your hardware might struggle with heavy tasks if it's not up to spec.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>liebridunin1973/meshmuse</title>
+      <link>https://github.com/liebridunin1973/meshmuse</link>
+      <guid isPermaLink="false">pepite-a0c1305426ddc28e</guid>
+      <pubDate>Mon, 07 Dec 2026 01:16:07 +0000</pubDate>
+      <category>repos</category>
+      <description>Meshmuse is an AI assistant that helps you create 3D models inside Blender, using your simple text descriptions. It's a great way to automate complex tasks and keep creative control with step-by-step checkpoints. However, you'll need to handle initial setup in Blender to get going.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>onuncapca1973/patchmind-free-api-for-blender</title>
+      <link>https://github.com/onuncapca1973/patchmind-free-api-for-blender</link>
+      <guid isPermaLink="false">pepite-628f4aa03174178a</guid>
+      <pubDate>Mon, 07 Dec 2026 11:16:52 +0000</pubDate>
+      <category>repos</category>
+      <description>Patchmind is a free AI tool for Blender that edits only what you select, allowing for precise changes such as texturing or sculpting. It's a precise solution that blends automation with manual control. Still, you'll have to work within the bounds of Blender's UI and the AI's capabilities.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>LoopViM: Looped Visual Memory Transformer</title>
+      <link>http://arxiv.org/abs/2612.11715v1</link>
+      <guid isPermaLink="false">pepite-ed40fb31e230297e</guid>
+      <pubDate>Mon, 07 Dec 2026 18:59:47 +0000</pubDate>
+      <category>research</category>
+      <description>LoopViM explores a new type of visual memory for AI models that improves how they make decisions by remembering detailed features. It's exciting for AI that needs to understand complex visuals over time. The downside is the extra computational demand from managing more memory.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own</title>
+      <link>http://arxiv.org/abs/2612.11691v1</link>
+      <guid isPermaLink="false">pepite-71e80bc0a87ef030</guid>
+      <pubDate>Mon, 07 Dec 2026 18:54:29 +0000</pubDate>
+      <category>finance</category>
+      <description>This research examines how errors in AI 'teachers' affect the models that learn from them. It's useful for improving AI training methods by identifying and managing these inherited mistakes. Currently, the work is theoretical and needs practical validation.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity</title>
+      <link>http://arxiv.org/abs/2612.11636v1</link>
+      <guid isPermaLink="false">pepite-0adb16bdbfed89df</guid>
+      <pubDate>Mon, 07 Dec 2026 18:30:18 +0000</pubDate>
+      <category>research</category>
+      <description>A new framework suggests that AI's incorrect outputs, or 'hallucinations,' vary in severity. This offers a more nuanced evaluation of AI reliability. However, quantifying these hallucinations can be challenging without agreed-upon metrics.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive</title>
+      <link>https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/</link>
+      <guid isPermaLink="false">pepite-60abed1305c582de</guid>
+      <pubDate>Tue, 08 Dec 2026 12:59:58 +0000</pubDate>
+      <category>models</category>
+      <description>AI is speeding up the search for new anti-aging drugs, screening vast numbers of compounds much faster than before. It's promising for medical breakthroughs, but proof of effectiveness remains unclear and contentious.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Privacy Violations in LLMs</title>
+      <link>https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html</link>
+      <guid isPermaLink="false">pepite-af7f1323dec8250e</guid>
+      <pubDate>Mon, 07 Dec 2026 19:26:32 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion around privacy concerns in large language models. Different deployment methods bring up unique privacy challenges, crucial to heed for user trust. However, real solutions to these issues are still not fully developed.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid isPermaLink="false">pepite-1087f03a13c94f0a</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
+      <category>research</category>
+      <description>Simon Willison shares a CLI tool for managing language models, featuring reasoning and integration with databases. It's handy for quickly deploying AI functionalities. The catch is you'll need some command line and database skills to use it effectively.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>A web app for running live transcription through Cohere Transcribe 2</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid isPermaLink="false">pepite-ebacc5aff535fb1f</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 +0000</pubDate>
+      <category>models</category>
+      <description>A web app that enables live transcription using Cohere's latest models. It allows seamless live speech-to-text conversion, useful for real-time applications. Initial setup and model size might require significant resources.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>AI Is Learning to Fix Its Own Mistakes</title>
+      <link>https://gradientflow.com/ai-is-learning-to-fix-its-own-mistakes/</link>
+      <guid isPermaLink="false">pepite-b36e3fa8e30d810b</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:56 +0000</pubDate>
+      <category>finance</category>
+      <description>An exploration of AI improving itself through model iterations and error correction. This could revolutionize AI updates by removing the need for constant human intervention. But it's still early days for this approach.
+
+— via Gradient Flow</description>
+    </item>
+    <item>
       <title>US intelligence wants new limits on AI research that could one day help crack the internet's encryption</title>
       <link>https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/</link>
       <guid isPermaLink="false">pepite-ccd0cf2c83e25489</guid>
@@ -1360,146 +1500,6 @@
       <pubDate>Wed, 25 Nov 2026 16:58:12 +0000</pubDate>
       <category>research</category>
       <description>A new paper discusses improving remote sensing with AI models by refining how they interpret visual and spatial data. This could push forward AI’s ability to understand real-world complexities. Practical use might be off until more trials confirm its benefits.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Towards Closing the Performance Gap in Cross-Modal Place Recognition</title>
-      <link>http://arxiv.org/abs/2611.34877v1</link>
-      <guid isPermaLink="false">pepite-8b572f384ac98c39</guid>
-      <pubDate>Wed, 25 Nov 2026 18:38:09 +0000</pubDate>
-      <category>research</category>
-      <description>This research tackles the challenge of matching places described in text with real photos. It’s intriguing for language-guided navigation. Nonetheless, it needs more work to be reliable in everyday use.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation</title>
-      <link>http://arxiv.org/abs/2611.34870v1</link>
-      <guid isPermaLink="false">pepite-5b4c070e767e52ac</guid>
-      <pubDate>Wed, 25 Nov 2026 18:34:46 +0000</pubDate>
-      <category>finance</category>
-      <description>A paper explores a new method for merging data in RDF knowledge graphs. It presents a clearer way to handle conflicts using schemas. If your work involves data organization, this could be useful, though it sounds a bit niche for general AI applications.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Quoting Jack Despain Zhou</title>
-      <link>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</link>
-      <guid isPermaLink="false">pepite-069f94445fa0f593</guid>
-      <pubDate>Thu, 26 Nov 2026 15:09:31 +0000</pubDate>
-      <category>models</category>
-      <description>Jack Despain Zhou comments on the overwhelming presence of AI-generated content in professional settings. It’s a sharp critique of generative AI's role in homogenizing communication. Those struggling with originality may find this perspective insightful.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>Sandboxes, secure inference, and keeping agents from going rogue</title>
-      <link>https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/</link>
-      <guid isPermaLink="false">pepite-3f85cd3a284dda51</guid>
-      <pubDate>Fri, 27 Nov 2026 08:40:00 +0000</pubDate>
-      <category>agents</category>
-      <description>A post discusses using secure sandboxes and inference methods to keep AI agents safe. It’s a practical look at defending against rogue AI behaviors. Implementation can be complex, so it requires a solid understanding of AI security basics.
-
-— via Stack Overflow</description>
-    </item>
-    <item>
-      <title>Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls</title>
-      <link>https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/</link>
-      <guid isPermaLink="false">pepite-19fd120ee363e12f</guid>
-      <pubDate>Thu, 26 Nov 2026 11:21:16 +0000</pubDate>
-      <category>other</category>
-      <description>Nvidia halts server shipments to Southeast Asia under new US export controls. This directly impacts businesses in Malaysia and nearby regions needing high-end hardware. This move creates immediate supply chain chaos and operational delays.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs</title>
-      <link>https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/</link>
-      <guid isPermaLink="false">pepite-e99bede8482e441e</guid>
-      <pubDate>Wed, 25 Nov 2026 20:51:02 +0000</pubDate>
-      <category>models</category>
-      <description>Chip restrictions and anti-distillation rules are starting to slow Chinese AI labs. This adds pressure, with potential delays in their development pace. The downside: it's a challenging time for labs needing US technology or know-how.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>OpenAI wants companies to trust it with sensitive work by promising not to look at their data</title>
-      <link>https://the-decoder.com/openai-wants-companies-to-trust-it-with-sensitive-work-by-promising-not-to-look-at-their-data/</link>
-      <guid isPermaLink="false">pepite-32865a30877055f1</guid>
-      <pubDate>Wed, 25 Nov 2026 18:22:02 +0000</pubDate>
-      <category>models</category>
-      <description>OpenAI's new 'Private Inference' promises data confidentiality during AI queries. It's a step towards making companies feel safer using OpenAI models for sensitive tasks. However, it's still in testing, meaning it's not fully open for everyone yet.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>alesha-pro/llm.asm</title>
-      <link>https://github.com/alesha-pro/llm.asm</link>
-      <guid isPermaLink="false">pepite-bd1827d39c79377e</guid>
-      <pubDate>Wed, 25 Nov 2026 07:28:51 +0000</pubDate>
-      <category>repos</category>
-      <description>A bold project rewriting AI essentials straight in assembly. This cuts out standard dependencies, assembling everything from scratch for precise control. The catch: diving into assembly means it's complex and user-unfriendly for most developers.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster</title>
-      <link>https://twitter.com/thsottiaux/status/2125784147889393806</link>
-      <guid isPermaLink="false">pepite-5b7bfc624b1a8e20</guid>
-      <pubDate>Thu, 26 Nov 2026 03:36:58 +0000</pubDate>
-      <category>models</category>
-      <description>OpenAI limits GPT-6.2 usage leading to faster hitting limits for some users. This change affects how much people can get from their AI tools quickly. The downside is users face constraints earlier, squeezing productivity for high-demand apps.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</title>
-      <link>https://techstackups.com/articles/google-workspace-ai-agents-mcp/</link>
-      <guid isPermaLink="false">pepite-5f8b8d0b572796b0</guid>
-      <pubDate>Thu, 26 Nov 2026 09:44:23 +0000</pubDate>
-      <category>agents</category>
-      <description>Google's AI agents are being routed to dedicated MCP servers. This keeps operations more contained and possibly more secure. However, the Gmail agent won't be sending emails yet, reflecting its limited operational scope.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Developing-Gamer/agent-sim</title>
-      <link>https://github.com/Developing-Gamer/agent-sim</link>
-      <guid isPermaLink="false">pepite-787f998a7e71c1a9</guid>
-      <pubDate>Sat, 21 Nov 2026 20:26:12 +0000</pubDate>
-      <category>repos</category>
-      <description>An open-source tool to test iOS apps with AI agents in a Linux setting. Great for simulating iOS app interactions without needing Apple hardware. But, it's demanding on resources and best suited for Linux users with hefty machines.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>A training engine for your local model, using your idle compute</title>
-      <link>https://github.com/sous-labs/songe</link>
-      <guid isPermaLink="false">pepite-5ff651f28a6e01a1</guid>
-      <pubDate>Tue, 24 Nov 2026 15:03:40 +0000</pubDate>
-      <category>models</category>
-      <description>A new discussion on using idle computational power to train models locally. This can cut costs and make training more accessible to smaller teams. The catch: it's reliant on having spare compute cycles available on your local machines.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents</title>
-      <link>http://arxiv.org/abs/2611.34852v1</link>
-      <guid isPermaLink="false">pepite-12c9bcf4e3247e81</guid>
-      <pubDate>Wed, 25 Nov 2026 18:25:30 +0000</pubDate>
-      <category>finance</category>
-      <description>A paper on evaluating deep research agents based on knowledge coverage. The focus is on how well agents explore research areas rather than just report quality. The challenge: it's a fresh paper, so you'd have to start by implementing the ideas through its code.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>HOG-WAM: Improving Visual Robustness through Future Gradient Prediction</title>
-      <link>http://arxiv.org/abs/2611.34811v1</link>
-      <guid isPermaLink="false">pepite-cc14cd4c93a6b353</guid>
-      <pubDate>Wed, 25 Nov 2026 17:59:24 +0000</pubDate>
-      <category>research</category>
-      <description>This research introduces a method to improve AI visuals using gradient predictions. It aims at making models more robust against visual clutter. However, you'll need to integrate their module into training, which adds another step to the process.
 
 — via arXiv</description>
     </item>
