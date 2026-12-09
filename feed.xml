@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds</title>
+      <link>https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/</link>
+      <guid isPermaLink="false">pepite-07cd4c93325a584d</guid>
+      <pubDate>Wed, 09 Dec 2026 09:49:28 +0000</pubDate>
+      <category>agents</category>
+      <description>A post analyzes how companies lag behind AI-driven attackers due to poor security practices. The findings stress the importance of clear security ownership. It's more of an industry insight than an actionable solution you can implement today.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work</title>
+      <link>https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/</link>
+      <guid isPermaLink="false">pepite-8f15e3915103dea7</guid>
+      <pubDate>Wed, 09 Dec 2026 14:30:00 +0000</pubDate>
+      <category>models</category>
+      <description>Google launched mini AI assistants aimed at boosting productivity. These assistants are designed to help you handle tasks with Dots and Muse. Details are thin, and practical utility might vary based on actual functions and integration.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Reflection Robotics’ new model aims to one-shot electronics manufacturing</title>
+      <link>https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/</link>
+      <guid isPermaLink="false">pepite-97ab3d137e140d1f</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+      <category>finance</category>
+      <description>Reflection Robotics plans to revolutionize electronics manufacturing with a new model. The model promises rapid teaching of precise tasks. It's still in the developmental phase, so don't expect immediate changes in manufacturing practices.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>erkamyaman/sleepytoken</title>
+      <link>https://github.com/erkamyaman/sleepytoken</link>
+      <guid isPermaLink="false">pepite-f28c294e717650b8</guid>
+      <pubDate>Tue, 08 Dec 2026 11:07:44 +0000</pubDate>
+      <category>repos</category>
+      <description>A GitHub tool called SleepyToken automates idea execution while you're sleeping. It uses leftover AI time to turn your notes into reality without you lifting a finger. The downside: you're trusting an agent to pick and act on your ideas overnight—a bit of a risky bet.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>QuarkLocksmithDetect/AI-Engineering-Lab</title>
+      <link>https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab</link>
+      <guid isPermaLink="false">pepite-6cd1f1c960401efc</guid>
+      <pubDate>Wed, 09 Dec 2026 13:15:21 +0000</pubDate>
+      <category>repos</category>
+      <description>AI Engineering Lab on GitHub offers a collection of project-based tutorials for learning AI. It's a handy resource for anyone from beginners to seasoned pros wanting practical experience with AI tools. Remember, it's just a starting point, so you'll need to integrate with real projects to maximize learning.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Show HN: Minimail – A Gmail client for multiple accounts and AI agents</title>
+      <link>https://github.com/riseandignite/minimail</link>
+      <guid isPermaLink="false">pepite-0cfa006fde9b3711</guid>
+      <pubDate>Tue, 08 Dec 2026 12:47:36 +0000</pubDate>
+      <category>agents</category>
+      <description>Minimail, shared on Hacker News, is a custom Gmail client integrating AI. It declutters multiple Gmail accounts while letting you use Claude or Codex for tasks. It’s free and open-source but requires some tech skills to set up and use AI features.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+      <guid isPermaLink="false">pepite-66cc34f2282836f6</guid>
+      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
+      <category>models</category>
+      <description>A Hacker News essay argues against limiting LLMs in cryptography research. The discussion highlights the importance of open access for advancing security fields. Just a conversation starter for now—no direct applications ready to use.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images</title>
+      <link>http://arxiv.org/abs/2612.13699v1</link>
+      <guid isPermaLink="false">pepite-1f9cb2a43a3bb865</guid>
+      <pubDate>Tue, 08 Dec 2026 18:59:53 +0000</pubDate>
+      <category>finance</category>
+      <description>TWMI-Bench is a new benchmark for testing AI's ability to handle multiple images. It aims to push the limits of modern visual agents beyond single-image reliance. Note, it’s more of a research tool—it ships with code, but it’s not a plug-and-play solution.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models</title>
+      <link>http://arxiv.org/abs/2612.13645v1</link>
+      <guid isPermaLink="false">pepite-4c292a0b97da0b73</guid>
+      <pubDate>Tue, 08 Dec 2026 18:28:55 +0000</pubDate>
+      <category>research</category>
+      <description>A paper proposes a way to control robot behavior at the inference stage. It uses a sparse autoencoder method to adjust models without retraining them. The method’s practical use might be limited due to reliance on specific robotics models and setups.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders</title>
+      <link>http://arxiv.org/abs/2612.13657v1</link>
+      <guid isPermaLink="false">pepite-a1729d7cf13210dc</guid>
+      <pubDate>Tue, 08 Dec 2026 18:38:55 +0000</pubDate>
+      <category>finance</category>
+      <description>A research paper introduces a model that combines collider data evaluations. It attempts to streamline signal detection and parameter inference in physics. However, it’s tailored to collider environments and not broadly applicable outside that field.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>[AINews] Nano Banana 3: Editability is All You Need</title>
+      <link>https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/</link>
+      <guid isPermaLink="false">pepite-e1b34cb7b142d3b5</guid>
+      <pubDate>Wed, 09 Dec 2026 12:07:44 +0000</pubDate>
+      <category>research</category>
+      <description>A Latent Space article discusses Google's updated image generation model. It's poised to enhance creative processes with fresh capabilities. Still a work in progress—real-world impact remains to be seen as it's an evolving feature.
+
+— via Latent Space</description>
+    </item>
+    <item>
+      <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
+      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
+      <guid isPermaLink="false">pepite-e63f11445ff995a4</guid>
+      <pubDate>Tue, 08 Dec 2026 15:36:00 +0000</pubDate>
+      <category>models</category>
+      <description>vLLM's blog post explores a new feature that optimizes GPU usage for large models. It cleverly reallocates unused GPU memory to enhance training. The drawback: it's a specific fix for environments dependent on heavy GPUs, limiting its general application.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Earshot: speech to text that stays on your device</title>
+      <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
+      <guid isPermaLink="false">pepite-ea42761fd10143af</guid>
+      <pubDate>Tue, 08 Dec 2026 22:38:00 +0000</pubDate>
+      <category>models</category>
+      <description>Earshot presents a way to transcribe speech to text on your device. It’s a privacy-focused approach keeping data local while running efficiently in browsers. It’s a cool tech demo right now; actual adoption might need more refinement.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>Where AI Decision Models Stand Today</title>
+      <link>https://gradientflow.com/where-ai-decision-models-stand-today/</link>
+      <guid isPermaLink="false">pepite-e22d693d48517886</guid>
+      <pubDate>Wed, 09 Dec 2026 12:44:31 +0000</pubDate>
+      <category>agents</category>
+      <description>A post on Gradient Flow discusses current AI decision modeling trends. It highlights new development tools like agent data runtimes. While insightful, it’s more of an industry snapshot than a direct utility.
+
+— via Gradient Flow</description>
+    </item>
+    <item>
       <title>Anthropic tells companies to check whether simple code will do before building an AI agent</title>
       <link>https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/</link>
       <guid isPermaLink="false">pepite-c06e0feab8be9a53</guid>
@@ -1362,145 +1502,5 @@
       <description>An inside look at the booming market for coding data. It's intriguing for understanding how AI models get their training data. The catch: this overview lacks specifics on data acquisition methods.
 
 — via Latent Space</description>
-    </item>
-    <item>
-      <title>The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?</title>
-      <link>http://arxiv.org/abs/2611.34823v1</link>
-      <guid isPermaLink="false">pepite-e0df915c7cbee015</guid>
-      <pubDate>Wed, 25 Nov 2026 18:07:44 +0000</pubDate>
-      <category>research</category>
-      <description>Paper presenting a benchmark for testing language models in early literacy. It's important for ensuring models work in underrepresented languages. The catch: this remains a research tool, not a consumer application yet.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation</title>
-      <link>http://arxiv.org/abs/2611.34795v1</link>
-      <guid isPermaLink="false">pepite-f504feb6096b8415</guid>
-      <pubDate>Wed, 25 Nov 2026 17:49:00 +0000</pubDate>
-      <category>research</category>
-      <description>CIRKDV2 paper on improving semantic segmentation using global image context. It promises better segmentation accuracy in AI models. The limitation: as with many papers, it remains theoretical until tested in real-world applications.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection</title>
-      <link>http://arxiv.org/abs/2611.34758v1</link>
-      <guid isPermaLink="false">pepite-62e347863f058980</guid>
-      <pubDate>Wed, 25 Nov 2026 17:28:59 +0000</pubDate>
-      <category>research</category>
-      <description>Paper on a method to detect backdoors in AI models via model 'diffing'. It's key for securing models against tampering. The downside: primarily of interest to those already dealing with model security.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token</title>
-      <link>https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/</link>
-      <guid isPermaLink="false">pepite-ae4039eff4967e39</guid>
-      <pubDate>Sat, 28 Nov 2026 09:45:33 +0000</pubDate>
-      <category>models</category>
-      <description>Ant Group's new LingSante-3.1-flash is a massive open medical AI model. It could set a new standard in medical AI research. The catch: it's extremely large, requiring serious hardware to run.
-
-— via MarkTechPost</description>
-    </item>
-    <item>
-      <title>How Clay Builds GTM Agents — Jeff Barg, Head of AI</title>
-      <link>https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/</link>
-      <guid isPermaLink="false">pepite-00bb51c293be1538</guid>
-      <pubDate>Thu, 26 Nov 2026 23:02:48 +0000</pubDate>
-      <category>agents</category>
-      <description>An article on Clay's GTM agents explains setting up infrastructure for agent-based market tactics. It's informative if you’re looking into automated market strategies. But it's more theory than practical guide for immediate use.
-
-— via Latent Space</description>
-    </item>
-    <item>
-      <title>After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead</title>
-      <link>https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/</link>
-      <guid isPermaLink="false">pepite-5320f5d21a0968a3</guid>
-      <pubDate>Thu, 26 Nov 2026 15:45:08 +0000</pubDate>
-      <category>models</category>
-      <description>A Chinese AI developer is searching for new training data sources after OpenAI and Anthropic limited data access. This shift might shape AI development dynamics globally. How effective these alternatives will be is still unknown.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error</title>
-      <link>https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/</link>
-      <guid isPermaLink="false">pepite-27f35f09a947a507</guid>
-      <pubDate>Thu, 26 Nov 2026 17:28:56 +0000</pubDate>
-      <category>finance</category>
-      <description>OpenAI adjusted billing for GPT-6.2, leading users to hit usage limits quicker. It highlights issues in AI service pricing and consumer impact. Users temporarily get extra perks, but the change signals possible cost efficiency issues ahead.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks</title>
-      <link>https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/</link>
-      <guid isPermaLink="false">pepite-fa2f0df7cd764ef2</guid>
-      <pubDate>Thu, 26 Nov 2026 11:30:06 +0000</pubDate>
-      <category>agents</category>
-      <description>Microsoft reveals how the ARTEX AI framework helps automate cyberattacks, raising security concerns. It’s alarming as it shows AI’s power when misused in state-backed operations. Defensive methods are getting more complex, but the threat grows as AI evolves.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>AI agents now control part of DeepMind's compute for Gemini experiments</title>
-      <link>https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/</link>
-      <guid isPermaLink="false">pepite-0587c05337072a45</guid>
-      <pubDate>Fri, 27 Nov 2026 00:03:18 +0000</pubDate>
-      <category>agents</category>
-      <description>AI agents are starting to manage some of DeepMind's computing resources for their Gemini research. This shows how AI can handle complex, large-scale tasks usually managed by humans. However, the idea of AI improving itself without human help is still quite a way off.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>nexu-io/opengame</title>
-      <link>https://github.com/nexu-io/opengame</link>
-      <guid isPermaLink="false">pepite-73302c5bb5ee358d</guid>
-      <pubDate>Wed, 25 Nov 2026 10:35:45 +0000</pubDate>
-      <category>repos</category>
-      <description>OpenGame is an open-source tool that turns AI into a full-scale game studio. It lets you build high-quality games from scratch with AI help. The challenge: making it all work well still requires some coding skills and patience.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>One guy is doing a hunger strike outside Anthropic, currently in his 3rd day</title>
-      <link>https://twitter.com/ElliotC1/status/2125689373337489419</link>
-      <guid isPermaLink="false">pepite-38b208016271b004</guid>
-      <pubDate>Thu, 26 Nov 2026 16:55:15 +0000</pubDate>
-      <category>other</category>
-      <description>A man is protesting outside Anthropic by going on a hunger strike. His actions spotlight public concerns and pressures around AI development. The focus is less on tech and more on the ethical and social issues around AI.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>JimLiu/open-artifact</title>
-      <link>https://github.com/JimLiu/open-artifact</link>
-      <guid isPermaLink="false">pepite-0cbc8c62d5dfcf5f</guid>
-      <pubDate>Tue, 17 Nov 2026 02:25:25 +0000</pubDate>
-      <category>repos</category>
-      <description>Open-Artifact is a tool to help AI agents create various digital artifacts like spreadsheets and designs. It’s great because it runs locally, meaning no dependency on specific vendors. But, without online support, you might miss out on any new features or updates.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>Nvidia was right to bring back Jensen Huang, writes Sarah Guo</title>
-      <link>https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo</link>
-      <guid isPermaLink="false">pepite-e5954a4e18dc32a8</guid>
-      <pubDate>Thu, 26 Nov 2026 20:39:05 +0000</pubDate>
-      <category>other</category>
-      <description>Sarah Guo argues for Nvidia reinstating Jensen Huang as CEO. The decision is debated in tech circles, as it highlights leadership's role in steering AI innovation. Yet, it’s mostly industry commentary without direct technical implications.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing</title>
-      <link>http://arxiv.org/abs/2611.34700v1</link>
-      <guid isPermaLink="false">pepite-18141e53b7c1f4de</guid>
-      <pubDate>Wed, 25 Nov 2026 16:58:12 +0000</pubDate>
-      <category>research</category>
-      <description>A new paper discusses improving remote sensing with AI models by refining how they interpret visual and spatial data. This could push forward AI’s ability to understand real-world complexities. Practical use might be off until more trials confirm its benefits.
-
-— via arXiv</description>
     </item>
 </channel></rss>
