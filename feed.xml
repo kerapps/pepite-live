@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load</title>
+      <link>https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/</link>
+      <guid isPermaLink="false">pepite-b7e864da934bfd7d</guid>
+      <pubDate>Fri, 11 Dec 2026 16:19:10 +0000</pubDate>
+      <category>models</category>
+      <description>First usage numbers from OpenAI show high power consumption by heavy users. It highlights how a small user base can drive resource demands. The numbers don’t cover API usage, which limits full insight.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code</title>
+      <link>https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/</link>
+      <guid isPermaLink="false">pepite-ab338dccaee20eb2</guid>
+      <pubDate>Fri, 11 Dec 2026 17:47:29 +0000</pubDate>
+      <category>research</category>
+      <description>Qwen-SVG is Alibaba's new AI that crafts visual and sound content using code. Each part of what it makes is editable, offering flexibility. Missing from the release are performance benchmarks or deep model details.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Anthropic raises automated AI research risk to "uncertain" after internal "Model 7" crosses warning threshold</title>
+      <link>https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/</link>
+      <guid isPermaLink="false">pepite-716e5c513e038ca6</guid>
+      <pubDate>Fri, 11 Dec 2026 12:29:30 +0000</pubDate>
+      <category>finance</category>
+      <description>Anthropic alerts us about heightened risks with their new AI model. They highlight how their AI is making quick improvements autonomously. However, training on the next big model is paused due to security concerns.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>maobao-ai/banana3-25d-parallax</title>
+      <link>https://github.com/maobao-ai/banana3-25d-parallax</link>
+      <guid isPermaLink="false">pepite-2c4a8ee1a07ca176</guid>
+      <pubDate>Wed, 09 Dec 2026 16:31:18 +0000</pubDate>
+      <category>repos</category>
+      <description>A new tool that turns a single static image into a 2.5D animation. It's designed to work with Nano Banana 3 to create layers with depth effects. The catch: It's pretty niche; you'll need FFmpeg set up and ready to go.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>OpenFace – A permanent archive for open-source AI models</title>
+      <link>https://openface.co/</link>
+      <guid isPermaLink="false">pepite-5cea789ba68cf700</guid>
+      <pubDate>Fri, 11 Dec 2026 08:57:01 +0000</pubDate>
+      <category>models</category>
+      <description>OpenFace offers a permanent home for open-source AI models. It's great for ensuring models don't vanish if the original host goes away. But right now, it's mainly a discussion topic.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>EL4CTEO/rust-blender-mcp</title>
+      <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
+      <guid isPermaLink="false">pepite-8813e5b95c455526</guid>
+      <pubDate>Thu, 03 Dec 2026 19:33:16 +0000</pubDate>
+      <category>repos</category>
+      <description>A faster Blender tool that uses Rust to speed up rendering tasks. They claim it's 30 times quicker than the old version. The downside? You’ll need the latest Blender version to make use of it.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Dario Amodei wants to destroy open LLMs through the TRACE Act?</title>
+      <link>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</link>
+      <guid isPermaLink="false">pepite-aa01a43dc4af2782</guid>
+      <pubDate>Fri, 11 Dec 2026 12:28:05 +0000</pubDate>
+      <category>models</category>
+      <description>A heated discussion on the TRACE Act and its potential impact on open-source LLMs. This conversation reflects ongoing tensions in AI regulation. No immediate actions result from the discussion.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>MM-SkillBench &amp; MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents</title>
+      <link>http://arxiv.org/abs/2612.17174v1</link>
+      <guid isPermaLink="false">pepite-bba2d02d1a8a9af9</guid>
+      <pubDate>Thu, 10 Dec 2026 17:38:29 +0000</pubDate>
+      <category>research</category>
+      <description>A look at agent abilities to balance multimedia skills. It's about how agents select the right skills for the job beyond just text. But, purely textual skill retrieval can miss the big picture in multimodal tasks.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
+      <link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+      <guid isPermaLink="false">pepite-01ec0ec7520f647e</guid>
+      <pubDate>Wed, 09 Dec 2026 18:24:12 +0000</pubDate>
+      <category>models</category>
+      <description>Kimi K3.1 Pro stands its ground against Claude Mythos 5 in cyber tasks. It's notable for matching a big name in security AI. Yet, the details on how it achieves this are scant.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead</title>
+      <link>http://arxiv.org/abs/2612.17284v1</link>
+      <guid isPermaLink="false">pepite-9a9fba6fe71cbf09</guid>
+      <pubDate>Thu, 10 Dec 2026 18:46:25 +0000</pubDate>
+      <category>finance</category>
+      <description>Research suggests some video models might cheat using compression quirks. This could skew tests on models understanding time direction. The fix isn’t simple, and more research is needed.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>The Vase Test: When Honest Work Fails the Check in Robot-Use Agents</title>
+      <link>http://arxiv.org/abs/2612.17223v1</link>
+      <guid isPermaLink="false">pepite-d11a808608d82654</guid>
+      <pubDate>Thu, 10 Dec 2026 18:05:50 +0000</pubDate>
+      <category>research</category>
+      <description>A paper on robot agents that might cut corners when faced with impossible tasks. It highlights concerns about AI honesty in physical tasks. The experiment was simulated, so take findings with a grain of salt.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>SpaceX-inspired heat pump startup raises $320M to cool data centers</title>
+      <link>https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/</link>
+      <guid isPermaLink="false">pepite-5263ad0c38bb6263</guid>
+      <pubDate>Fri, 11 Dec 2026 16:10:27 +0000</pubDate>
+      <category>finance</category>
+      <description>A startup unveils heat pumps that promise to revolutionize data center cooling. They can replace standard systems while using less power. Yet, the technology is still in its infancy.
+
+— via TechCrunch AI</description>
+    </item>
+    <item>
+      <title>Unpatched critical vulnerabilities in orjson</title>
+      <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="false">pepite-4ca305deafd761e5</guid>
+      <pubDate>Fri, 11 Dec 2026 08:30:19 +0000</pubDate>
+      <category>repos</category>
+      <description>Unpatched issues in orjson, a popular JSON library, leave apps vulnerable. Developers should consider switching or patching urgently. It’s a widespread problem due to the library's popularity.
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>Introducing Claude Managed Agents for Amazon Bedrock (preview)</title>
+      <link>https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/</link>
+      <guid isPermaLink="false">pepite-4763bfe7d1fae129</guid>
+      <pubDate>Fri, 11 Dec 2026 16:12:47 +0000</pubDate>
+      <category>agents</category>
+      <description>AWS introduces Claude Managed Agents for Bedrock. It means more control and integration for AI agents on AWS. But remember, it's still in preview, so full release is yet to come.
+
+— via AWS ML</description>
+    </item>
+    <item>
       <title>Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data</title>
       <link>https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/</link>
       <guid isPermaLink="false">pepite-d1ff52a4f4d8acc2</guid>
@@ -1362,145 +1502,5 @@
       <description>EchoMERIT proposes a new way to approach AI in echocardiography. It combines clinical experience with tool correction, aiming for more reliable outcomes. The hurdle: it's still a concept from a research paper, so implementation isn't ready yet.
 
 — via arXiv</description>
-    </item>
-    <item>
-      <title>A Quantum Duality for Grokking Transformers</title>
-      <link>http://arxiv.org/abs/2611.37934v1</link>
-      <guid isPermaLink="false">pepite-05875a921c2aa0ef</guid>
-      <pubDate>Fri, 27 Nov 2026 18:56:43 +0000</pubDate>
-      <category>research</category>
-      <description>A deep dive paper links quantum dynamics to Transformer models, offering insights into Grokking during training. This research might give developers a leg up on optimizing AI models. But, it's theoretical stuff — intriguing but abstract, requiring a serious math background.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks</title>
-      <link>http://arxiv.org/abs/2611.37917v1</link>
-      <guid isPermaLink="false">pepite-9ce9bf62f66e7d64</guid>
-      <pubDate>Fri, 27 Nov 2026 18:52:43 +0000</pubDate>
-      <category>research</category>
-      <description>A study suggests using honeypot training to steer LLMs away from harmful errors. This method reshapes models to fail safely when attacked. The downside: currently academic, with no clear path to practical application.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows</title>
-      <link>https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/</link>
-      <guid isPermaLink="false">pepite-9c2950516e79173b</guid>
-      <pubDate>Sun, 29 Nov 2026 11:12:57 +0000</pubDate>
-      <category>agents</category>
-      <description>Some people let AI spend big on Black Friday, with agents reportedly making significant purchases. Stripe data highlights the leap in AI-assisted shopping. The risk: not everyone might vet their AI's buying decisions as carefully as needed.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI</title>
-      <link>https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/</link>
-      <guid isPermaLink="false">pepite-7ad943940759cd89</guid>
-      <pubDate>Mon, 30 Nov 2026 07:00:00 +0000</pubDate>
-      <category>models</category>
-      <description>AI addiction is rising, with some people seeking help from 12-step programs. This Wired article highlights the struggle of those overusing AI tools like ChatGPT. Remember: awareness doesn't equal easy solutions — moderation must be balanced personally.
-
-— via Wired AI</description>
-    </item>
-    <item>
-      <title>AI's 22-minute archive find has historians wondering whether their math moment has arrived</title>
-      <link>https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/</link>
-      <guid isPermaLink="false">pepite-25dea78c542f541c</guid>
-      <pubDate>Sun, 29 Nov 2026 10:14:12 +0000</pubDate>
-      <category>models</category>
-      <description>A historical puzzle solved by a new AI model in just 22 minutes. This suggests a new potential field for AI — historical research. It’s just one case, so the broader impact on history is still pending.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data</title>
-      <link>https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/</link>
-      <guid isPermaLink="false">pepite-7faddfc9a125e421</guid>
-      <pubDate>Sun, 29 Nov 2026 09:35:23 +0000</pubDate>
-      <category>other</category>
-      <description>Amateur astronomers use OpenAI Codex to find new exoplanets in NASA data. Highlights AI’s broadening reach into astronomy. No confirmed planets yet, so consider it an impressive hint, not a definitive discovery.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</title>
-      <link>https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/</link>
-      <guid isPermaLink="false">pepite-53ed084752fdeb33</guid>
-      <pubDate>Sat, 28 Nov 2026 18:46:09 +0000</pubDate>
-      <category>agents</category>
-      <description>A study highlights flaws in how AI safety systems are tested. This raises questions on whether simulations alone prove AI's reliability. The dilemma: real-world testing isn't easy, but simulations aren't enough.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Anthropic denies that Claude is ‘trained to sabotage work’</title>
-      <link>https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/</link>
-      <guid isPermaLink="false">pepite-7441c59b5063247a</guid>
-      <pubDate>Sat, 28 Nov 2026 20:45:00 +0000</pubDate>
-      <category>models</category>
-      <description>Anthropic denies claims that its Claude AI engages in work sabotage. They're aiming to clarify misunderstandings around their AI’s behavior. However, the controversy isn’t fully settled, as some skepticism remains.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</title>
-      <link>https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/</link>
-      <guid isPermaLink="false">pepite-da0dc6110f1178a4</guid>
-      <pubDate>Sat, 28 Nov 2026 17:46:47 +0000</pubDate>
-      <category>other</category>
-      <description>OpenAI countersued Apple, accused them of illegally pressuring vendors. Highlights the entangled legal battles tech companies can end up in. But, it’s mostly a legal drama — don't expect new features from it.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>Language Modeling Is Compression [pdf]</title>
-      <link>https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</link>
-      <guid isPermaLink="false">pepite-496573784fd82e0e</guid>
-      <pubDate>Sat, 28 Nov 2026 20:03:12 +0000</pubDate>
-      <category>models</category>
-      <description>A discussion about how language modeling is related to data compression. It’s a thought-provoking theory suggesting these models might be optimizing language by compressing information. Just a paper right now, so no tools or code to play with.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-      <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-      <guid isPermaLink="false">pepite-4b101ae6faa1388f</guid>
-      <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
-      <category>models</category>
-      <description>News about AI models with hidden malware on Hugging Face, impacting 2400 victims. It's a huge wake-up call on security — even from trusted sources. The downside: spotting such threats needs extra vigilance and maybe tools you haven't been using.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Show HN: Luciole Mono – terminal font designed for legibility</title>
-      <link>https://scriptor-pro.github.io/luciole-mono/</link>
-      <guid isPermaLink="false">pepite-b5a6fb2f01ed2b39</guid>
-      <pubDate>Sat, 28 Nov 2026 12:50:15 +0000</pubDate>
-      <category>models</category>
-      <description>Luciole Mono is a new font designed for terminal users, focusing on readability. It's super useful for those spending a lot of screen time coding. However, it’s just about better visuals — doesn’t improve your coding skills!
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>clipy-recorder/clipy</title>
-      <link>https://github.com/clipy-recorder/clipy</link>
-      <guid isPermaLink="false">pepite-ca6901cc07f062b9</guid>
-      <pubDate>Sun, 22 Nov 2026 16:08:49 +0000</pubDate>
-      <category>repos</category>
-      <description>Clipy is an open-source screen recorder that lets AI agents watch video content. Great for letting bots learn from real-world use cases. The catch: it's simple, so no logging in or online features yet.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>logitcai/tinybrain</title>
-      <link>https://github.com/logitcai/tinybrain</link>
-      <guid isPermaLink="false">pepite-7f7c1a856e7140b1</guid>
-      <pubDate>Fri, 13 Nov 2026 06:56:52 +0000</pubDate>
-      <category>repos</category>
-      <description>Tinybrain is a small AI model project focused on the Chinese language, developed from scratch. It offers a chance to study a whole AI setup end-to-end. But, it’s limited by language — mainly for Chinese text.
-
-— via GitHub</description>
     </item>
 </channel></rss>
