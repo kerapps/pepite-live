@@ -4,6 +4,146 @@
   <link>https://kerapps.github.io/pepite-live</link>
   <description>Undiscovered gems for people who build with AI</description>
     <item>
+      <title>Molmo 3 brings open-source 3D spatial understanding to compact vision models</title>
+      <link>https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/</link>
+      <guid isPermaLink="false">pepite-23d460a4f02acbc1</guid>
+      <pubDate>Sat, 12 Dec 2026 12:41:15 +0000</pubDate>
+      <category>models</category>
+      <description>Molmo 3, an open-source vision model, steps up 3D spatial recognition in small devices. It beats larger models in tasks like depth estimation. You'll need some compatible setups to make it useful, particularly in robotics.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>Real-world business test shows leading AI agents still cannot turn a profit</title>
+      <link>https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/</link>
+      <guid isPermaLink="false">pepite-fca20814fc56037d</guid>
+      <pubDate>Sat, 12 Dec 2026 11:58:53 +0000</pubDate>
+      <category>agents</category>
+      <description>Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading… It landed in the last few hours.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds</title>
+      <link>https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/</link>
+      <guid isPermaLink="false">pepite-f8f29f089046b119</guid>
+      <pubDate>Sat, 12 Dec 2026 12:20:45 +0000</pubDate>
+      <category>research</category>
+      <description>A study revealing that big AI companies like OpenAI and Google share the same few data suppliers. This insight underscores the risks if one of these few suppliers falters. There's a geopolitical twist too, with a divide noted between US and China.
+
+— via The Decoder</description>
+    </item>
+    <item>
+      <title>51bodila/awesome-chatgpt-trading</title>
+      <link>https://github.com/51bodila/awesome-chatgpt-trading</link>
+      <guid isPermaLink="false">pepite-c24c006d190d65ba</guid>
+      <pubDate>Fri, 11 Dec 2026 21:31:11 +0000</pubDate>
+      <category>repos</category>
+      <description>A GitHub repo with tools for using ChatGPT in stock trading. It's like having a virtual assistant that suggests trades, backtests them, and sets clear rules to follow. The catch: you'll need some coding knowledge to get the most out of it.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>MANMAY01-bug/local-llm-chat-ui</title>
+      <link>https://github.com/MANMAY01-bug/local-llm-chat-ui</link>
+      <guid isPermaLink="false">pepite-224119a3daf7ccca</guid>
+      <pubDate>Fri, 11 Dec 2026 19:20:08 +0000</pubDate>
+      <category>repos</category>
+      <description>A desktop app for running AI chat models locally, even offline. You just open a single file, choose your model, and you're set. The gotcha: you need to bring your own model file and setup isn't turnkey.
+
+— via GitHub</description>
+    </item>
+    <item>
+      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <guid isPermaLink="false">pepite-bf72ac1895a721f0</guid>
+      <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
+      <category>models</category>
+      <description>A discussion on using evolution strategies for tweaking large AI models. It's a new way to improve models without traditional reinforcement learning. The downside: it's theoretical for now, with no hands-on code to try.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
+      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+      <guid isPermaLink="false">pepite-cccae7e7d075a7cd</guid>
+      <pubDate>Fri, 11 Dec 2026 21:12:51 +0000</pubDate>
+      <category>models</category>
+      <description>A review article comparing AI models GPT-6.3 Astra and Claude Fable 5.2 on cost versus performance. It claims Astra offers near-top performance at a fraction of the cost. However, these are self-reported numbers and could differ in real-world tests.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>Show HN: Cekura – Benchmarking emotional intelligence in voice AI</title>
+      <link>https://news.ycombinator.com/item?id=50840628</link>
+      <guid isPermaLink="false">pepite-f2f02b9c5124246f</guid>
+      <pubDate>Thu, 10 Dec 2026 16:47:56 +0000</pubDate>
+      <category>research</category>
+      <description>A real-world business experiment showing three leading AI agents failing to turn profits. The effort highlights where AI still struggles in unpredictable, complex tasks. The clear takeaway: AI isn't ready to run a business solo just yet.
+
+— via Hacker News</description>
+    </item>
+    <item>
+      <title>How US and Chinese LLMs Build on Each Other</title>
+      <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
+      <guid isPermaLink="false">pepite-736ec04c41408deb</guid>
+      <pubDate>Sat, 12 Dec 2026 12:21:28 +0000</pubDate>
+      <category>models</category>
+      <description>Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs It landed in the last few hours.
+
+— via Sebastian Raschka</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra</title>
+      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
+      <guid isPermaLink="false">pepite-65d9fa73708de2a0</guid>
+      <pubDate>Fri, 11 Dec 2026 22:30:41 +0000</pubDate>
+      <category>research</category>
+      <description>GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra…
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>Finding and Reading the Right Evidence: Choquet Fusion and Question-Gated Evidence Spotlighting for Domain-Specific Question Answering</title>
+      <link>http://arxiv.org/abs/2612.17191v1</link>
+      <guid isPermaLink="false">pepite-4d100ad44bbf99fc</guid>
+      <pubDate>Thu, 10 Dec 2026 17:50:04 +0000</pubDate>
+      <category>research</category>
+      <description>We describe our solution to the IEEE CIS challenge on domain-specific question answering, where every team uses the same 32-billion-parameter language model on one GPU within one hour. Once retrieval placed the deciding passage in the context, the remaining errors were judgement errors: confusing look-alike papers, answering from the gist instead of the… And it ships with code, so you can try it rather than just read about it.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>ASSAY: Testing Harness Edits Where the Agent Fails</title>
+      <link>http://arxiv.org/abs/2612.17171v1</link>
+      <guid isPermaLink="false">pepite-e8fe1c9f7cd8dcf1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:37:56 +0000</pubDate>
+      <category>research</category>
+      <description>Automatic harness evolution improves LLM agents by editing the prompts, tools, memory, and control logic around a frozen model. Each round uses failed trajectories to guide edits and tests whether those edits help, but trajectory outcomes serve neither step well. An outcome does not say where the run went wrong, since it arrives only at the end of the… And it ships with code, so you can try it rather than just read about it.
+
+— via arXiv</description>
+    </item>
+    <item>
+      <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
+      <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
+      <guid isPermaLink="false">pepite-8582da8610c6bbb2</guid>
+      <pubDate>Fri, 11 Dec 2026 23:52:35 +0000</pubDate>
+      <category>finance</category>
+      <description>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries.…
+
+— via Simon Willison</description>
+    </item>
+    <item>
+      <title>Forensic Analysis Reveals Chip Origins of Open-Weight AI Models</title>
+      <link>https://spectrum.ieee.org/ai-model-forensics-chip-origins</link>
+      <guid isPermaLink="false">pepite-607c8c437140a11b</guid>
+      <pubDate>Sat, 12 Dec 2026 14:00:01 +0000</pubDate>
+      <category>models</category>
+      <description>Since the U.S. Department of Commerce restricted remote access to advanced AI chips in November, U.S. chip firms must consider whether their buyers might allow remote access to clients in China or Russia. But requiring a license for remote access to powerful chips is one thing. Enforcing where the chips are and who is using them is another. Last month IEEE… It landed in the last few hours.
+
+— via IEEE Spectrum AI</description>
+    </item>
+    <item>
       <title>OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load</title>
       <link>https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/</link>
       <guid isPermaLink="false">pepite-b7e864da934bfd7d</guid>
@@ -1362,145 +1502,5 @@
       <description>TorchTLX by PyTorch and AMD aims to boost performance with new kernels on specific GPUs. This matters because it exploits GPU power more efficiently. Limitations may arise if you're using older, unsupported hardware.
 
 — via PyTorch</description>
-    </item>
-    <item>
-      <title>Quoting Josh Dunsterville</title>
-      <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
-      <guid isPermaLink="false">pepite-5227694e899f32eb</guid>
-      <pubDate>Tue, 01 Dec 2026 16:10:18 +0000</pubDate>
-      <category>agents</category>
-      <description>Simon Willison's piece on Grok Build discusses branding shifts. It's a neat dive into how companies reposition and evolve over time. The major catch? No earth-shaking news; it's more about observing a naming journey.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers</title>
-      <link>http://arxiv.org/abs/2611.41884v1</link>
-      <guid isPermaLink="false">pepite-f3d3479f3c133f01</guid>
-      <pubDate>Mon, 30 Nov 2026 18:52:48 +0000</pubDate>
-      <category>research</category>
-      <description>QFrBLiMa paper introduces a Quebec French benchmark for linguistic research on regional differences. It’s valuable for developing more inclusive language tools. The catch: it’s very niche, so broader applicability might be limited.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Vision in the Era of Agents: Toward Recursive Self-Improvement</title>
-      <link>http://arxiv.org/abs/2611.41879v1</link>
-      <guid isPermaLink="false">pepite-111559dc236d89fe</guid>
-      <pubDate>Mon, 30 Nov 2026 18:51:01 +0000</pubDate>
-      <category>research</category>
-      <description>This paper explores how agents in visual tasks self-improve over time. It's great as it ties reasoning to visual inputs, opening new doors for AI agents. However, practical applications for current projects may not be immediately clear.
-
-— via arXiv</description>
-    </item>
-    <item>
-      <title>Enterprise RAG Advent Calendar: 24 Days to Shape a Perfect Pipeline</title>
-      <link>https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/</link>
-      <guid isPermaLink="false">pepite-f2d3b7d5f7790034</guid>
-      <pubDate>Tue, 01 Dec 2026 18:54:46 +0000</pubDate>
-      <category>agents</category>
-      <description>A post in Towards Data Science discusses 'Enterprise RAG' to optimize AI data pipelines. This offers actionable steps for refining data handling processes. Yet, it requires commitment throughout December to reap benefits fully.
-
-— via Towards Data Science</description>
-    </item>
-    <item>
-      <title>Anthropic rejects claims that Claude sabotages coding work tied to AI development</title>
-      <link>https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/</link>
-      <guid isPermaLink="false">pepite-a396a1fb216dcbb3</guid>
-      <pubDate>Sun, 29 Nov 2026 12:37:38 +0000</pubDate>
-      <category>finance</category>
-      <description>Anthropic dismisses claims that their AI, Claude, intentionally messes up coding tasks. They assure users it's more about the AI being cautiously configured than sabotage. The catch: some mistrust remains, and the statement comes with no concrete dataset or method changes.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous"</title>
-      <link>https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/</link>
-      <guid isPermaLink="false">pepite-681c340c9fe74865</guid>
-      <pubDate>Sun, 29 Nov 2026 14:00:22 +0000</pubDate>
-      <category>models</category>
-      <description>Philosopher Thomas Nagel critiques the notion of conscious AI systems. He argues that AI can't have consciousness due to the lack of biological components. The twist: this perspective hasn't stopped ongoing debates about AI's capabilities.
-
-— via The Decoder</description>
-    </item>
-    <item>
-      <title>Rocket, an Indian rival to Lovable and Replit, is shutting down</title>
-      <link>https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/</link>
-      <guid isPermaLink="false">pepite-bd47087ce50da699</guid>
-      <pubDate>Sun, 29 Nov 2026 15:36:00 +0000</pubDate>
-      <category>finance</category>
-      <description>Rocket, a rival to coding platforms like Replit, is shutting down. Despite backing from big investors, financial strains forced this closure. The catch: it shows even strong startups can struggle in the competitive tech environment.
-
-— via TechCrunch AI</description>
-    </item>
-    <item>
-      <title>mays69426/oobabooga-webui</title>
-      <link>https://github.com/mays69426/oobabooga-webui</link>
-      <guid isPermaLink="false">pepite-42b2524c375e92e1</guid>
-      <pubDate>Mon, 30 Nov 2026 03:35:52 +0000</pubDate>
-      <category>repos</category>
-      <description>Oobabooga-webui is a hassle-free setup tool for running AI models on your PC. It simplifies the installation with an easy Windows command or offline archive option. The catch: you need to tweak some files yourself before starting.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>closure5573/facefusion-fp8</title>
-      <link>https://github.com/closure5573/facefusion-fp8</link>
-      <guid isPermaLink="false">pepite-5d3b5889903b7a79</guid>
-      <pubDate>Mon, 30 Nov 2026 03:33:24 +0000</pubDate>
-      <category>repos</category>
-      <description>Facefusion-fp8 makes it simple to set up AI to swap faces in videos on your Windows computer. It's convenient with instant setup commands or offline downloads to suit your needs. The limitation: configuration tweaks are still on you before the final launch.
-
-— via GitHub</description>
-    </item>
-    <item>
-      <title>Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</title>
-      <link>https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</link>
-      <guid isPermaLink="false">pepite-efaa2c359a8d6405</guid>
-      <pubDate>Mon, 30 Nov 2026 00:53:27 +0000</pubDate>
-      <category>other</category>
-      <description>Nvidia is reportedly cutting its gaming GPU supply by another 20-30% for Q4. This affects builders depending on these GPUs for AI and gaming rigs. The downside: get ready for possible delays and increased prices.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Crowdsourcing AI Agents to Solve P Equals NP</title>
-      <link>https://pequalnp.com/pnp</link>
-      <guid isPermaLink="false">pepite-d3eed0f586e2c1a3</guid>
-      <pubDate>Sun, 29 Nov 2026 13:43:04 +0000</pubDate>
-      <category>agents</category>
-      <description>A discussion explores using AI agents to tackle solving the P equals NP problem. It's fascinating because it leverages collective intelligence for one of the biggest unsolved issues in computer science. But don't expect a solution anytime soon — this is pure brainstorming, no breakthroughs or code yet.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Ask HN: What software and hardware are you sing for self hosted LLM rigs?</title>
-      <link>https://news.ycombinator.com/item?id=50695664</link>
-      <guid isPermaLink="false">pepite-52ab715a320b152a</guid>
-      <pubDate>Mon, 30 Nov 2026 04:12:57 +0000</pubDate>
-      <category>models</category>
-      <description>A Hacker News thread delves into what software and hardware enthusiasts use for self-hosted LLMs. It's valuable insight for those wanting to run language models at home. However, the conversation is scattered — expect mixed quality and advice.
-
-— via Hacker News</description>
-    </item>
-    <item>
-      <title>Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</title>
-      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-      <guid isPermaLink="false">pepite-bac68c4c09ffe7d6</guid>
-      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
-      <category>agents</category>
-      <description>Simon Willison talks about what's next for coding, now considered 'solved,' on Lenny's Podcast. He's honest about the evolving role of engineers in the era of coding agents. Here's the catch: no magic answer here, just more questions to ponder.
-
-— via Simon Willison</description>
-    </item>
-    <item>
-      <title>EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents</title>
-      <link>http://arxiv.org/abs/2611.37877v1</link>
-      <guid isPermaLink="false">pepite-830b91d8a5ac7120</guid>
-      <pubDate>Fri, 27 Nov 2026 18:31:14 +0000</pubDate>
-      <category>research</category>
-      <description>EchoMERIT proposes a new way to approach AI in echocardiography. It combines clinical experience with tool correction, aiming for more reliable outcomes. The hurdle: it's still a concept from a research paper, so implementation isn't ready yet.
-
-— via arXiv</description>
     </item>
 </channel></rss>
